@@ -1,0 +1,11 @@
+# Epoch AI Trajectory Runbook Dependencies
+
+# Web scraping
+selenium>=4.0.0
+requests>=2.31.0
+
+# Web drivers
+webdriver-manager>=4.0.0
+
+# Progress and utilities
+tqdm>=4.65.0

@@ -1,0 +1,107 @@
+2026-01-26 12:16:58 - root - INFO - ============================================================
+2026-01-26 12:16:58 - root - INFO - Logging initialized
+2026-01-26 12:16:58 - root - INFO - Log file: ./logs\20260126_121657\epochai_trajectory_20260126_121657.log
+2026-01-26 12:16:58 - root - INFO - Log level: DEBUG
+2026-01-26 12:16:58 - root - INFO - Run timestamp: 20260126_121657
+2026-01-26 12:16:58 - root - INFO - ============================================================
+2026-01-26 12:17:00 - scraper - INFO - Chrome driver initialized
+2026-01-26 12:17:00 - scraper - INFO - Download directory: D:\Projects\SIMBA-RUNBOOKS\EpochaAI_Trajectory_Runbook\downloads\20260126_121657
+2026-01-26 12:17:00 - scraper - INFO - Navigating to https://epoch.ai/data/
+2026-01-26 12:17:07 - scraper - INFO - Page loaded successfully
+2026-01-26 12:17:07 - scraper - INFO - Handling cookie consent...
+2026-01-26 12:17:07 - scraper - INFO - Cookie consent dialog found
+2026-01-26 12:17:10 - scraper - INFO - Cookie consent accepted
+2026-01-26 12:17:10 - scraper - INFO - Scrolling to download section...
+2026-01-26 12:17:12 - scraper - INFO - Scrolled to download section
+2026-01-26 12:17:12 - scraper - INFO - Using click-based download (fully dynamic)
+2026-01-26 12:17:12 - scraper - INFO - Looking for download buttons: ['AI Models', 'AI Benchmarking', 'Machine Learning Hardware']
+2026-01-26 12:17:12 - scraper - INFO - Found 8 download items on page
+2026-01-26 12:17:12 - scraper - INFO - Clicking download for AI Models
+2026-01-26 12:17:13 - scraper - ERROR - Click download failed for AI Models: Message: element click intercepted: Element is not clickable at point (1288, 2333)
+  (Session info: chrome=144.0.7559.60)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6269a5715
+	0x7ff6269a5770
+	0x7ff62675108d
+	0x7ff6267b4935
+	0x7ff6267b204a
+	0x7ff6267aeee5
+	0x7ff6267add80
+	0x7ff62679efc6
+	0x7ff6267d598a
+	0x7ff62679e846
+	0x7ff6267f9e45
+	0x7ff62679cc28
+	0x7ff62679db33
+	0x7ff626c8e9f0
+	0x7ff626c88ded
+	0x7ff626ca969a
+	0x7ff6269c11e5
+	0x7ff6269c99cc
+	0x7ff6269aebf4
+	0x7ff6269aeda6
+	0x7ff626994e87
+	0x7ffd307253e0
+	0x7ffd3166485b
+
+2026-01-26 12:17:13 - scraper - INFO - Clicking download for AI Benchmarking
+2026-01-26 12:17:14 - scraper - ERROR - Click download failed for AI Benchmarking: Message: element click intercepted: Element is not clickable at point (1288, 2433)
+  (Session info: chrome=144.0.7559.60)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6269a5715
+	0x7ff6269a5770
+	0x7ff62675108d
+	0x7ff6267b4935
+	0x7ff6267b204a
+	0x7ff6267aeee5
+	0x7ff6267add80
+	0x7ff62679efc6
+	0x7ff6267d598a
+	0x7ff62679e846
+	0x7ff6267f9e45
+	0x7ff62679cc28
+	0x7ff62679db33
+	0x7ff626c8e9f0
+	0x7ff626c88ded
+	0x7ff626ca969a
+	0x7ff6269c11e5
+	0x7ff6269c99cc
+	0x7ff6269aebf4
+	0x7ff6269aeda6
+	0x7ff626994e87
+	0x7ffd307253e0
+	0x7ffd3166485b
+
+2026-01-26 12:17:14 - scraper - INFO - Clicking download for Machine Learning Hardware
+2026-01-26 12:17:15 - scraper - ERROR - Click download failed for Machine Learning Hardware: Message: element click intercepted: Element is not clickable at point (1288, 2634)
+  (Session info: chrome=144.0.7559.60)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6269a5715
+	0x7ff6269a5770
+	0x7ff62675108d
+	0x7ff6267b4935
+	0x7ff6267b204a
+	0x7ff6267aeee5
+	0x7ff6267add80
+	0x7ff62679efc6
+	0x7ff6267d598a
+	0x7ff62679e846
+	0x7ff6267f9e45
+	0x7ff62679cc28
+	0x7ff62679db33
+	0x7ff626c8e9f0
+	0x7ff626c88ded
+	0x7ff626ca969a
+	0x7ff6269c11e5
+	0x7ff6269c99cc
+	0x7ff6269aebf4
+	0x7ff6269aeda6
+	0x7ff626994e87
+	0x7ffd307253e0
+	0x7ffd3166485b
+
+2026-01-26 12:17:17 - scraper - INFO - Browser closed
+2026-01-26 12:17:17 - __main__ - ERROR - No files were downloaded

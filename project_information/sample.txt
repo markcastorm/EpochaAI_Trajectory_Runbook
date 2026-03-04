@@ -1,0 +1,2950 @@
+<html lang="en" style="--current-header-height: 64px; --current-header-position: 0;"><head>
+  
+    <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-2JLB2RT2V0&amp;cx=c&amp;gtm=4e61m0"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-TB9Q2NN5"></script><script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent','default',{
+    ad_storage:'denied',
+    analytics_storage:'denied',
+    ad_user_data:'denied',
+    ad_personalization:'denied',
+    wait_for_update:500
+  });
+</script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TB9Q2NN5');</script>
+<!-- End Google Tag Manager -->
+
+<script>
+  function setConsent(consent) {
+    gtag('consent', 'update', {
+      'ad_storage': consent ? 'granted' : 'denied',
+      'analytics_storage': consent ? 'granted' : 'denied',
+      'ad_user_data': consent ? 'granted' : 'denied',
+      'ad_personalization': consent ? 'granted' : 'denied',
+    });
+
+    if (consent) {
+      loadClarity();
+    }
+  }
+
+  function loadClarity() {
+    // Microsoft Clarity tracking code
+    (function (c, l, a, r, i, t, y) {
+        c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
+        t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, "clarity", "script", "mrxdks5ty9");
+  }
+
+  function createCookie(name, value, days) {
+      var expires = "";
+      if (days) {
+          var date = new Date();
+          date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+          expires = "; expires=" + date.toUTCString();
+      }
+      document.cookie = name + "=" + value + expires + "; path=/";
+  }
+
+  function readCookie(name) {
+      var nameEQ = name + "=";
+      var ca = document.cookie.split(';');
+      for (var i = 0; i < ca.length; i++) {
+          var c = ca[i];
+          while (c.charAt(0) == ' ') c = c.substring(1, c.length);
+          if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length, c.length);
+      }
+      return null;
+  }
+
+  function eraseCookie(name) {
+      createCookie(name, "", -1);
+  }
+
+  function isConsentGranted() {
+      var consent = readCookie('cookie-notice-dismissed');
+      return consent === 'true';
+  }
+
+  window.isConsentGranted = isConsentGranted;
+
+  function checkCookieConsent() {
+      var cookieConsent = readCookie('cookie-notice-dismissed');
+      var consentDate = readCookie('cookie-consent-date');
+
+      if (cookieConsent && consentDate) {
+          var currentDate = new Date();
+          var consentDateObj = new Date(consentDate);
+
+          if ((currentDate - consentDateObj) / (1000 * 60 * 60 * 24) < 30) {
+              setConsent(cookieConsent === 'true');
+              return true;
+          } else {
+              eraseCookie('cookie-notice-dismissed');
+              eraseCookie('cookie-consent-date');
+          }
+      }
+      return false;
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    if (!checkCookieConsent()) {
+        document.getElementById('cookie-notice').style.display = 'block';
+        document.getElementById('cookie-notice-accept').addEventListener("click", function () {
+            createCookie('cookie-notice-dismissed', 'true', 31);
+            createCookie('cookie-consent-date', new Date().toISOString(), 31);
+            setConsent(true);
+            document.getElementById('cookie-notice').style.display = 'none';
+            location.reload();
+        });
+
+        document.getElementById('cookie-notice-decline').addEventListener("click", function () {
+            createCookie('cookie-notice-dismissed', 'false', 31);
+            createCookie('cookie-consent-date', new Date().toISOString(), 31);
+            setConsent(false);
+            var cookies = document.cookie.split(";");
+            for (var i = 0; i < cookies.length; i++) {
+                var cookie = cookies[i];
+                var eqPos = cookie.indexOf("=");
+                var name = eqPos > -1 ? cookie.substr(0, eqPos) : cookie;
+                if (name.trim().startsWith('_ga')) {
+                    document.cookie = name + "=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+                }
+            }
+            document.getElementById('cookie-notice').style.display = 'none';
+        });
+    }
+  });
+</script>
+
+  
+
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<meta name="generator" content="Jekyll v4.2.2">
+<meta property="og:title" content="Data on the Trajectory of AI">
+<meta property="og:locale" content="en_US">
+<meta name="description" content="Our public datasets catalog over 3200 machine learning models. Explore data and graphs showing the growth and trajectory of AI from 1950 to today.">
+<meta property="og:description" content="Our public datasets catalog over 3200 machine learning models. Explore data and graphs showing the growth and trajectory of AI from 1950 to today.">
+<style data-tippy-stylesheet="">.tippy-box[data-animation=fade][data-state=hidden]{opacity:0}[data-tippy-root]{max-width:calc(100vw - 10px)}.tippy-box{position:relative;background-color:#333;color:#fff;border-radius:4px;font-size:14px;line-height:1.4;outline:0;transition-property:transform,visibility,opacity}.tippy-box[data-placement^=top]>.tippy-arrow{bottom:0}.tippy-box[data-placement^=top]>.tippy-arrow:before{bottom:-7px;left:0;border-width:8px 8px 0;border-top-color:initial;transform-origin:center top}.tippy-box[data-placement^=bottom]>.tippy-arrow{top:0}.tippy-box[data-placement^=bottom]>.tippy-arrow:before{top:-7px;left:0;border-width:0 8px 8px;border-bottom-color:initial;transform-origin:center bottom}.tippy-box[data-placement^=left]>.tippy-arrow{right:0}.tippy-box[data-placement^=left]>.tippy-arrow:before{border-width:8px 0 8px 8px;border-left-color:initial;right:-7px;transform-origin:center left}.tippy-box[data-placement^=right]>.tippy-arrow{left:0}.tippy-box[data-placement^=right]>.tippy-arrow:before{left:-7px;border-width:8px 8px 8px 0;border-right-color:initial;transform-origin:center right}.tippy-box[data-inertia][data-state=visible]{transition-timing-function:cubic-bezier(.54,1.5,.38,1.11)}.tippy-arrow{width:16px;height:16px;color:#333}.tippy-arrow:before{content:"";position:absolute;border-color:transparent;border-style:solid}.tippy-content{position:relative;padding:5px 9px;z-index:1}</style><link rel="canonical" href="https://epoch.ai/data">
+<meta property="og:url" content="https://epoch.ai/data">
+<meta property="og:site_name" content="Epoch AI">
+<meta property="og:image" content="https://epoch.ai/assets/images/datahub/twitter-cards/hub.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="twitter:image" content="https://epoch.ai/assets/images/datahub/twitter-cards/hub.png">
+<meta property="twitter:title" content="Data on the Trajectory of AI">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"Our public datasets catalog over 3200 machine learning models. Explore data and graphs showing the growth and trajectory of AI from 1950 to today.","headline":"Data on the Trajectory of AI","image":"https://epoch.ai/assets/images/datahub/twitter-cards/hub.png","url":"https://epoch.ai/data"}</script>
+<!-- End Jekyll SEO tag -->
+
+  
+  
+
+ 
+  
+    <title>Data on the Trajectory of AI | Epoch AI Database | Epoch AI</title>
+  
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="/assets/css/micromodal.css">
+  <link rel="shortcut icon" type="image/png" href="/assets/images/favicon.png">
+  <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Epoch AI" href="/atom.xml">
+
+  
+
+  <!-- MathJax -->
+  
+  
+  <script type="text/x-mathjax-config">
+    MathJax.Hub.Config({
+      tex2jax: {
+        inlineMath: [ ['$','$'], ["\\(","\\)"] ],
+        processEscapes: true
+      },
+    });
+  </script>
+
+
+<script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
+
+  
+
+  <script async="" src="https://ga.jspm.io/npm:es-module-shims@1.8.2/dist/es-module-shims.js"></script>
+
+  <link rel="stylesheet" href="/assets/css/main.css">
+
+  <script src="/assets/js/micromodal.min.js"></script>
+
+  <!-- Copy buttons -->
+  <script src="/assets/js/clipboard.min.js"></script>
+  <script>
+  'use strict';
+
+  // TODO Temporary, compress
+  function addCopyButton(node) {
+    let copyButton;
+
+    if (node.tagName == 'PRE') {
+      copyButton = document.createElement('button');
+      node.parentElement.appendChild(copyButton);
+      node.parentElement.classList.add('copiable-wrapper');
+      node.classList.add('copy-target');
+      copyButton.classList.add('copy-button');
+
+      //copyButton.innerHTML = '<i class="bi-clipboard copy-icon"></i>';
+      copyButton.innerHTML = '<img class="copy-icon" src="/assets/images/icons/copy-icon.svg">';
+    } else {
+      let wrapper = document.createElement('div');
+      wrapper.classList.add('copiable-wrapper');
+      node.parentNode.insertBefore(wrapper, node);
+      wrapper.appendChild(node);
+
+      copyButton = document.createElement('button');
+      node.parentElement.appendChild(copyButton);
+      node.parentElement.classList.add('copiable-wrapper');
+      node.classList.add('copy-target');
+      copyButton.classList.add('copy-button');
+
+      //copyButton.innerHTML = '<i class="bi-clipboard copy-icon"></i>';
+      copyButton.innerHTML = '<img class="copy-icon" src="/assets/images/icons/copy-icon.svg">';
+    }
+
+    copyButton.querySelector('.copy-icon').style.backgroundColor = node.style.backgroundColor;
+
+    let clipboard = new ClipboardJS(copyButton, {
+      target: function(trigger) {
+        return trigger.parentElement.querySelector('.copy-target');
+      },
+    });
+
+    let tooltip = tippy(copyButton, {
+      content: 'Copied',
+      theme: 'epoch-default',
+      trigger: 'manual',
+      placement: 'left',
+      appendTo: copyButton,
+      arrow: false,
+      offset: [1, -1],
+    });
+
+    clipboard.on('success', function(e) {
+      e.clearSelection();
+
+      let icon = e.trigger.querySelector('.copy-icon');
+      icon.classList.remove('bi-clipboard');
+      icon.classList.add('bi-clipboard-check');
+
+      tooltip.show();
+      setTimeout(() => {
+        tooltip.hide();
+        icon.classList.remove('bi-clipboard-check');
+        icon.classList.add('bi-clipboard');
+      }, 1200);
+    });
+
+    clipboard.on('error', function(e) {
+      e.clearSelection();
+    });
+  }
+
+  window.addEventListener('DOMContentLoaded', () => {
+    for (let element of document.querySelectorAll('pre, .boxed-text')) {
+      addCopyButton(element);
+    }
+  });
+</script>
+
+  <script>
+  'use strict';
+
+  let today = new Date();
+  let currentDateStr = today.toISOString().split('T')[0];
+  let currentYearStr = today.getUTCFullYear().toString();
+
+  // Format: 31 Jul 2021
+  let currentDateCitationStr = today.getUTCDate() + ' ' + [
+    'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
+    'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'
+  ][today.getUTCMonth()] + ' ' + currentYearStr;
+
+  document.addEventListener('DOMContentLoaded', function() {
+    injectCurrentDates();
+  });
+
+  function injectCurrentDates(container=document) {
+    for (let node of container.querySelectorAll('.current-date-unfilled')) {
+      if (node.dataset.citationFormat == 'true') {
+        node.innerHTML = currentDateCitationStr;
+      } else {
+        node.innerHTML = currentDateStr;
+      }
+      node.classList.remove('current-date-unfilled');
+    }
+
+    for (let node of container.querySelectorAll('.current-year-unfilled')) {
+      node.innerHTML = currentYearStr;
+      node.classList.remove('current-year-unfilled');
+    }
+  }
+</script>
+
+  <script>
+  'use strict';
+
+  document.addEventListener('DOMContentLoaded', function() {
+    let onTouchDevice = matchMedia('(hover: none)').matches;
+
+    //
+    // Jump on click
+
+    const delta = 10;
+    let mouseAnchor = {x: null, y: null};
+
+    window.handleSelectableLinks = function(container) {
+      for (let node of container.querySelectorAll('[data-selectable-link]')) {
+        node.addEventListener('mousedown', (e) => {
+          mouseAnchor.x = e.pageX;
+          mouseAnchor.y = e.pageY;
+        });
+
+        node.addEventListener('mouseup', (e) => {
+          let dist = (mouseAnchor.x - e.pageX)**2 + (mouseAnchor.y - e.pageY)**2;
+          if (dist > delta) {
+            return;
+          }
+
+          let clickEvent = new MouseEvent("click", e)
+          node.dispatchEvent(clickEvent);
+          if (e.target.tagName == 'A' || clickEvent.defaultPrevented) {
+            return;
+          }
+
+          if (e.target.classList.contains('uncertainty') || e.target.classList.contains('info-icon')) {
+            return
+          }
+
+          // True click! Follow the link.
+          if (node.dataset.newTab || e.ctrlKey) {
+            window.open(node.dataset.selectableLink, '_blank');
+          } else {
+            window.location.href = node.dataset.selectableLink;
+          }
+        });
+      }
+    }
+
+    window.handleSelectableLinks(document);
+  });
+
+</script>
+
+  <script>
+  'use strict';
+
+  document.addEventListener('DOMContentLoaded', () => {
+    document.body.addEventListener('click', (e) => {
+      if (e.target.tagName === 'A' && e.target.href.startsWith(window.location.origin)) {
+        // Freeze the navigation bar until we stop scrolling
+        freezeNavBar();
+        unfreezeNavBarOnScrollStop();
+      }
+    });
+  });
+</script>
+
+
+  
+    <script src="https://analytics.ahrefs.com/analytics.js" data-key="HCcchIMJEcnDVKXyC8B9JQ" async=""></script>
+    <script src="https://analytics.ahrefs.com/analytics.js" data-key="SHIGyhPNastN56E1DmbuBQ" async=""></script>
+  
+
+  <script>
+  'use strict';
+
+  // Deobfuscate email addresses
+
+  function addMailDeobfuscator(element) {
+    element.addEventListener('mouseover', () => element.href = 'mailto:' + atob(element.dataset.contact));
+    element.addEventListener('focus', () => element.href = 'mailto:' + atob(element.dataset.contact));
+  }
+
+  window.addEventListener('load', () => {
+    for (let element of document.querySelectorAll("[data-contact]")) {
+      addMailDeobfuscator(element);
+      if (element.dataset.contactSetText == "true") {
+        element.innerHTML = atob(element.dataset.contact);
+      }
+    }
+  });
+</script>
+
+  <script src="https://unpkg.com/@popperjs/core@2.11.2"></script>
+<script src="https://unpkg.com/tippy.js@6.2.6"></script>
+
+  <link rel="stylesheet" href="/assets/css/handorgel.min.css">
+<script src="/assets/js/handorgel.min.js"></script>
+
+<script>
+  "use strict";
+
+  let getAccordionByNode;
+  let makeFoldable;
+  let makeUnfoldable;
+  let followInternalLink;
+
+  {
+    let accordions = [];
+    let nodeToAccordion = new Map();
+
+    getAccordionByNode = function(node) {
+      return nodeToAccordion.get(node);
+    };
+
+    makeUnfoldable = function(container) {
+      if (!container.classList.contains('fold-container')) {
+        return;
+      }
+
+      container.classList.remove('fold-container');
+
+      for (let accordion of accordions) {
+        if (accordion.element === container) {
+          accordion.destroy();
+          accordions.splice(accordions.indexOf(accordion), 1);
+          break;
+        }
+      }
+
+      nodeToAccordion.delete(handorgelDiv);
+
+      let nodes = [];
+
+      for (let handorgelHeader of container.querySelectorAll('.handorgel__header')) {
+        let header = document.createElement(handorgelHeader.dataset.headerType);
+        handorgelHeader.querySelector('handorgel__header__icon').remove();
+        header.innerHTML = handorgelHeader.querySelector('.handorgel__header__button').innerHTML;
+        header.id = handorgelHeader.id;
+
+        let content = handorgelHeader.nextElementSibling;
+
+        let section = document.createElement('div');
+        section.appendChild(header);
+        for (let child of content.children) {
+          section.appendChild(child);
+        }
+        section.classList.add('folded-section');
+
+        nodes.push(section);
+      }
+
+      container.innerHTML = '';
+      for (let node of nodes) {
+        container.appendChild(node);
+      }
+    };
+
+    makeFoldable = function(container, openByDefault=false) {
+      if (container.classList.contains('fold-container')) {
+        return;
+      }
+
+      container.classList.add('fold-container');
+
+      let handorgelDiv = document.createElement('div');
+      handorgelDiv.classList.add('handorgel');
+
+      let openByDefaultArray = []; // fold-wise
+
+      for (let section of container.querySelectorAll('.folded-section')) {
+        let header = section.querySelector('h1,h2,h3,h4,h5,h6');
+        let button = document.createElement('button');
+        if (container.dataset.foldOpenIcon) {
+          button.innerHTML = header.innerHTML + ' <img class="handorgel__header__icon" src="' + container.dataset.foldOpenIcon + '">';
+        } else {
+          button.innerHTML = header.innerHTML + ' <img class="handorgel__header__icon" src="/assets/images/icons/chevron-down.svg">';
+        }
+
+        openByDefaultArray.push(section.dataset.openByDefault);
+
+        button.classList.add('handorgel__header__button');
+        button.id = header.id; // Handorgel overwrites the h* id :_(
+
+        header.classList.add('handorgel__header');
+        header.innerHTML = '';
+        header.dataset.headerType = header.tagName;
+        header.appendChild(button);
+
+        handorgelDiv.appendChild(header);
+
+        let content = document.createElement('div');
+        content.classList.add('handorgel__content');
+        for (let clazz of section.classList) {
+          content.classList.add(clazz);
+        }
+        if (openByDefault) {
+          content.dataset.open = 'true';
+        }
+        content.dataset.close = true;
+        let innerDiv = document.createElement('div');
+        content.appendChild(innerDiv);
+
+        for (let element of [...section.children]) {
+          innerDiv.appendChild(element);
+        }
+
+        handorgelDiv.appendChild(content);
+
+        button.addEventListener('click', () => {
+          // If the section header goes out of view, scroll it back into view
+          setTimeout(() => {
+            if (header.getBoundingClientRect().top < 0) {
+              // Get scroll margin
+              let margin = parseInt(getComputedStyle(button).scrollMarginTop);
+              //header.scrollIntoView({behavior: 'smooth'});
+              window.scrollBy({
+                top: header.getBoundingClientRect().top - margin,
+                behavior: 'smooth',
+              });
+            }
+          }, 400);
+        });
+      }
+
+      container.innerHTML = '';
+      container.appendChild(handorgelDiv);
+
+      let options = {
+        multiSelectable: container.dataset.multiSelectable != 'false',
+        collapsible: container.dataset.collapsible != 'false',
+        initialOpenTransition: false,
+      };
+
+      let accordion = new handorgel(handorgelDiv, options);
+
+      nodeToAccordion.set(handorgelDiv, accordion);
+      accordions.push(accordion);
+
+      for (let content of document.querySelectorAll('.handorgel .handorgel__content')) {
+        // To remove margins
+        markTopNodes(content.children[0]);
+        markBottomNodes(content.children[0]);
+      }
+
+      accordion.on('fold:open', function (e) {
+        setTimeout(() => {
+          // The browser won't play the animation for the margin or padding bottom
+          // starting from height 0, so we need to wait for the height to change
+          // before we can set the margin/padding.
+          e.content.classList.add('expanded');
+          if (container.dataset.foldCloseIcon) {
+            e.button.querySelector('.handorgel__header__icon').src = container.dataset.foldCloseIcon;
+          }
+        }, 0);
+      });
+
+      accordion.on('fold:close', function (e) {
+        e.content.classList.remove('expanded');
+        if (container.dataset.foldOpenIcon) {
+          e.button.querySelector('.handorgel__header__icon').src = container.dataset.foldOpenIcon;
+        }
+      });
+
+      // Open the first one
+      for (let i = 0; i < accordion.folds.length; i++) {
+        let fold = accordion.folds[i];
+        if (openByDefaultArray[i]) {
+          fold.open({transition: false});
+        }
+      }
+    };
+
+    function markTopNodes(node) {
+      node.classList.add('top-node');
+      if (node.children.length > 0) {
+        markTopNodes(node.children[0]);
+      }
+    }
+
+    function markBottomNodes(node) {
+      node.classList.add('bottom-node');
+      if (node.children.length > 0) {
+        markBottomNodes(node.children[node.children.length - 1]);
+      }
+    }
+
+    function scrollTo(node) {
+      node.scrollIntoView({
+        behavior: 'smooth',
+      });
+    }
+
+    function openFold(accordion, fold, scrollTarget) {
+      if (!scrollTarget) scrollTarget = fold.header;
+
+      if (!fold.expanded) {
+        accordion.once('fold:opened', (f) => {
+        });
+        fold.open({transition: false});
+      }
+    }
+
+    followInternalLink = function(href) {
+      let id = href.slice(1);
+
+      // Is it a fold?
+      for (let accordion of accordions) {
+        for (let fold of accordion.folds) {
+          if (fold.button.id == id) {
+            openFold(accordion, fold);
+            return true;
+          }
+        }
+      }
+
+      // Is it _inside_ a fold?
+      let element = document.getElementById(id);
+      if (!element) return false;
+
+      let node = element;
+      while (node) {
+        for (let accordion of accordions) {
+          for (let fold of accordion.folds) {
+            if (fold.button == node || fold.content == node) {
+              openFold(accordion, fold, element);
+              return true;
+            }
+          }
+        }
+        node = node.parentElement;
+      }
+
+      return false;
+    };
+
+    document.addEventListener('click', (e) => {
+      if (e.target.tagName == 'A' && e.target.hasAttribute('href') && !e.shiftKey && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        const newUrl = new URL(e.target.href);
+        const currentUrl = new URL(window.location.href);
+
+        if (newUrl.pathname == currentUrl.pathname && newUrl.hash) {
+          followInternalLink(newUrl.hash);
+        }
+      }
+    });
+
+    // On state restoration, follow the link
+    window.addEventListener('popstate', (e) => {
+      const newUrl = new URL(window.location.href);
+      if (newUrl.hash) {
+        followInternalLink(newUrl.hash);
+      }
+    });
+  }
+</script>
+
+
+  <script src="/assets/js/footnotes.js"></script>
+
+  
+
+  <script>
+    // Constants
+    window.epochApi = "https://backend.epoch.ai/api/";
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/datahub.css">
+
+<style id="epoch-table-styles">.fancy-epoch-table {
+  margin-bottom: 20px;
+}
+.fancy-epoch-table .table-caption {
+  margin-bottom: 16px;
+  font-size: 18px;
+  letter-spacing: 0.18px;
+}
+@media (max-width: 767px) {
+  .fancy-epoch-table .table-caption {
+    font-size: 16px;
+    letter-spacing: 0.08px;
+  }
+}
+.fancy-epoch-table .search-table-input {
+  width: 324px;
+  border-radius: 8px;
+  border: 1px solid var(--Gray-300);
+  background: #fff;
+  margin-bottom: 16px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-right: 12px;
+  padding-left: 48px;
+  background: url("/assets/images/icons/search-loupe.svg") no-repeat 12px 50%;
+  color: var(--Gray-700);
+  /* Body/Body 1 */
+  font-family: "Messina Sans";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 160%; /* 28.8px */
+  letter-spacing: 0.18px;
+}
+.fancy-epoch-table .search-table-input:hover {
+  border: 1px solid var(--Gray-400);
+}
+.fancy-epoch-table .search-table-input:focus {
+  border: 1px solid var(--Green-500);
+}
+.fancy-epoch-table .search-table-input:invalid {
+  border: 1px solid var(--System-Status-Error);
+}
+.fancy-epoch-table .search-table-input:disabled {
+  border-radius: var(--Non-Pill-Radius, 8px);
+  border: 1px solid var(--Gray-300);
+  background: var(--Disabled);
+}
+.fancy-epoch-table .epoch-table {
+  width: 100%;
+}
+.fancy-epoch-table .ellipsable:not(.expanded) .long {
+  display: none;
+}
+.fancy-epoch-table .ellipsable.expanded .ellipsis {
+  display: none;
+}
+.fancy-epoch-table.has-footnote .epoch-table-container {
+  margin-bottom: 16px;
+}
+.fancy-epoch-table.has-footnote .table-footnote {
+  margin-bottom: 48px;
+  font-size: 16px;
+}
+
+.epoch-table-container table,
+table.epoch-table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+.epoch-table-container table.no-left-freeze td:first-child,
+.epoch-table-container table.no-left-freeze th:first-child,
+table.epoch-table.no-left-freeze td:first-child,
+table.epoch-table.no-left-freeze th:first-child {
+  position: static;
+}
+.epoch-table-container table mark,
+table.epoch-table mark {
+  background-color: #fedf89;
+}
+.epoch-table-container table tr:last-child td,
+table.epoch-table tr:last-child td {
+  border-bottom: 1px solid var(--Gray-200);
+}
+.epoch-table-container table td,
+.epoch-table-container table th,
+table.epoch-table td,
+table.epoch-table th {
+  padding: 8px;
+  text-align: left;
+  vertical-align: top;
+  border-right: none;
+  border-bottom: none;
+  border-top: 1px solid var(--Gray-200);
+  border-left: 1px solid var(--Gray-200);
+}
+.epoch-table-container table td:last-child,
+.epoch-table-container table th:last-child,
+table.epoch-table td:last-child,
+table.epoch-table th:last-child {
+  border-right: 1px solid var(--Gray-200);
+}
+.epoch-table-container table td, .epoch-table-container table td > *,
+.epoch-table-container table th,
+.epoch-table-container table th > *,
+table.epoch-table td,
+table.epoch-table td > *,
+table.epoch-table th,
+table.epoch-table th > * {
+  color: var(--Gray-900);
+  /* Body/Body 1 */
+  font-family: "Messina Sans";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 160%; /* 28.8px */
+  letter-spacing: 0.18px;
+}
+@media (max-width: 767px) {
+  .epoch-table-container table td, .epoch-table-container table td > *,
+  .epoch-table-container table th,
+  .epoch-table-container table th > *,
+  table.epoch-table td,
+  table.epoch-table td > *,
+  table.epoch-table th,
+  table.epoch-table th > * {
+    font-size: 14px;
+    letter-spacing: 0.07px;
+  }
+}
+.epoch-table-container table td:first-child,
+.epoch-table-container table th:first-child,
+table.epoch-table td:first-child,
+table.epoch-table th:first-child {
+  position: sticky;
+  left: 0;
+}
+.epoch-table-container table thead,
+table.epoch-table thead {
+  z-index: 1;
+  position: sticky;
+  top: 0;
+}
+.epoch-table-container table th,
+table.epoch-table th {
+  color: var(--Gray-900);
+  font-family: "Messina Sans";
+  font-style: normal;
+  font-weight: 600;
+  line-height: 160%; /* 28.8px */
+  background: var(--Gray-100);
+}
+.epoch-table-container table tbody td,
+table.epoch-table tbody td {
+  background-color: #fff;
+}
+.epoch-table-container table tbody tr.even td,
+table.epoch-table tbody tr.even td {
+  background: var(--Gray-25);
+}
+
+.epoch-table-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.epoch-table-cards .epoch-table-card .epoch-table-card-header {
+  width: 100%;
+  display: flex;
+  height: 40px;
+  align-items: center;
+  gap: 8px;
+  align-self: stretch;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  color: var(--Gray-900);
+  font-family: "Messina Sans";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 120%; /* 19.2px */
+  letter-spacing: -0.32px;
+  margin-bottom: 4px;
+}
+.epoch-table-cards .epoch-table-card .epoch-table-card-header:hover {
+  background: var(--Gray-100);
+}
+.epoch-table-cards .epoch-table-card:not(.open) .epoch-table-card-header svg {
+  transform: rotate(-90deg);
+}
+.epoch-table-cards .epoch-table-card:not(.open) .epoch-table-card-content {
+  display: none;
+}
+.epoch-table-cards .epoch-table-card-content {
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+  align-items: flex-start;
+  gap: 8px;
+  border-radius: 8px;
+  border: 1px solid var(--Gray-200);
+  background: #fff;
+}
+.epoch-table-cards .epoch-table-card-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  width: 100%;
+}
+.epoch-table-cards .epoch-table-card-name {
+  color: var(--Gray-600);
+  font-family: "Messina Sans";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 160%; /* 22.4px */
+  letter-spacing: 0.07px;
+}
+.epoch-table-cards .epoch-table-card-value {
+  padding: 8px;
+  align-self: stretch;
+  border-radius: 8px;
+  background: var(--Gray-25);
+  color: var(--Gray-900);
+  font-family: "Messina Sans";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 160%; /* 22.4px */
+  letter-spacing: 0.07px;
+}
+
+.epoch-table-container:not(.no-max-height) {
+  max-height: 600px;
+}
+.epoch-table-container {
+  overflow-x: auto;
+}
+.epoch-table-container::-webkit-scrollbar {
+  display: none;
+}
+.epoch-table-container {
+  scrollbar-width: none;
+}
+
+@media (max-width: 767px) {
+  .fancy-epoch-table.cardable .epoch-table-container {
+    display: none;
+  }
+  .fancy-epoch-table.cardable .search-table-input {
+    display: none;
+  }
+}
+@media (min-width: 768px) {
+  .epoch-table-cards {
+    display: none;
+  }
+}
+.fancy-epoch-table.always-cardable .epoch-table-cards {
+  display: flex;
+}
+.fancy-epoch-table.always-cardable .epoch-table-container {
+  display: none;
+}
+.fancy-epoch-table.always-cardable .search-table-input {
+  display: none;
+}</style><style type="text/css">.CtxtMenu_InfoClose {  top:.2em; right:.2em;}
+.CtxtMenu_InfoContent {  overflow:auto; text-align:left; font-size:80%;  padding:.4em .6em; border:1px inset; margin:1em 0px;  max-height:20em; max-width:30em; background-color:#EEEEEE;  white-space:normal;}
+.CtxtMenu_Info.CtxtMenu_MousePost {outline:none;}
+.CtxtMenu_Info {  position:fixed; left:50%; width:auto; text-align:center;  border:3px outset; padding:1em 2em; background-color:#DDDDDD;  color:black;  cursor:default; font-family:message-box; font-size:120%;  font-style:normal; text-indent:0; text-transform:none;  line-height:normal; letter-spacing:normal; word-spacing:normal;  word-wrap:normal; white-space:nowrap; float:none; z-index:201;  border-radius: 15px;                     /* Opera 10.5 and IE9 */  -webkit-border-radius:15px;               /* Safari and Chrome */  -moz-border-radius:15px;                  /* Firefox */  -khtml-border-radius:15px;                /* Konqueror */  box-shadow:0px 10px 20px #808080;         /* Opera 10.5 and IE9 */  -webkit-box-shadow:0px 10px 20px #808080; /* Safari 3 & Chrome */  -moz-box-shadow:0px 10px 20px #808080;    /* Forefox 3.5 */  -khtml-box-shadow:0px 10px 20px #808080;  /* Konqueror */  filter:progid:DXImageTransform.Microsoft.dropshadow(OffX=2, OffY=2, Color="gray", Positive="true"); /* IE */}
+</style><style type="text/css">.CtxtMenu_MenuClose {  position:absolute;  cursor:pointer;  display:inline-block;  border:2px solid #AAA;  border-radius:18px;  -webkit-border-radius: 18px;             /* Safari and Chrome */  -moz-border-radius: 18px;                /* Firefox */  -khtml-border-radius: 18px;              /* Konqueror */  font-family: "Courier New", Courier;  font-size:24px;  color:#F0F0F0}
+.CtxtMenu_MenuClose span {  display:block; background-color:#AAA; border:1.5px solid;  border-radius:18px;  -webkit-border-radius: 18px;             /* Safari and Chrome */  -moz-border-radius: 18px;                /* Firefox */  -khtml-border-radius: 18px;              /* Konqueror */  line-height:0;  padding:8px 0 6px     /* may need to be browser-specific */}
+.CtxtMenu_MenuClose:hover {  color:white!important;  border:2px solid #CCC!important}
+.CtxtMenu_MenuClose:hover span {  background-color:#CCC!important}
+.CtxtMenu_MenuClose:hover:focus {  outline:none}
+</style><style type="text/css">.CtxtMenu_Menu {  position:absolute;  background-color:white;  color:black;  width:auto; padding:5px 0px;  border:1px solid #CCCCCC; margin:0; cursor:default;  font: menu; text-align:left; text-indent:0; text-transform:none;  line-height:normal; letter-spacing:normal; word-spacing:normal;  word-wrap:normal; white-space:nowrap; float:none; z-index:201;  border-radius: 5px;                     /* Opera 10.5 and IE9 */  -webkit-border-radius: 5px;             /* Safari and Chrome */  -moz-border-radius: 5px;                /* Firefox */  -khtml-border-radius: 5px;              /* Konqueror */  box-shadow:0px 10px 20px #808080;         /* Opera 10.5 and IE9 */  -webkit-box-shadow:0px 10px 20px #808080; /* Safari 3 & Chrome */  -moz-box-shadow:0px 10px 20px #808080;    /* Forefox 3.5 */  -khtml-box-shadow:0px 10px 20px #808080;  /* Konqueror */}
+.CtxtMenu_MenuItem {  padding: 1px 2em;  background:transparent;}
+.CtxtMenu_MenuArrow {  position:absolute; right:.5em; padding-top:.25em; color:#666666;  font-family: null; font-size: .75em}
+.CtxtMenu_MenuActive .CtxtMenu_MenuArrow {color:white}
+.CtxtMenu_MenuArrow.CtxtMenu_RTL {left:.5em; right:auto}
+.CtxtMenu_MenuCheck {  position:absolute; left:.7em;  font-family: null}
+.CtxtMenu_MenuCheck.CtxtMenu_RTL { right:.7em; left:auto }
+.CtxtMenu_MenuRadioCheck {  position:absolute; left: .7em;}
+.CtxtMenu_MenuRadioCheck.CtxtMenu_RTL {  right: .7em; left:auto}
+.CtxtMenu_MenuInputBox {  padding-left: 1em; right:.5em; color:#666666;  font-family: null;}
+.CtxtMenu_MenuInputBox.CtxtMenu_RTL {  left: .1em;}
+.CtxtMenu_MenuComboBox {  left:.1em; padding-bottom:.5em;}
+.CtxtMenu_MenuSlider {  left: .1em;}
+.CtxtMenu_SliderValue {  position:absolute; right:.1em; padding-top:.25em; color:#333333;  font-size: .75em}
+.CtxtMenu_SliderBar {  outline: none; background: #d3d3d3}
+.CtxtMenu_MenuLabel {  padding: 1px 2em 3px 1.33em;  font-style:italic}
+.CtxtMenu_MenuRule {  border-top: 1px solid #DDDDDD;  margin: 4px 3px;}
+.CtxtMenu_MenuDisabled {  color:GrayText}
+.CtxtMenu_MenuActive {  background-color: #606872;  color: white;}
+.CtxtMenu_MenuDisabled:focus {  background-color: #E8E8E8}
+.CtxtMenu_MenuLabel:focus {  background-color: #E8E8E8}
+.CtxtMenu_ContextMenu:focus {  outline:none}
+.CtxtMenu_ContextMenu .CtxtMenu_MenuItem:focus {  outline:none}
+.CtxtMenu_SelectionMenu {  position:relative; float:left;  border-bottom: none; -webkit-box-shadow:none; -webkit-border-radius:0px; }
+.CtxtMenu_SelectionItem {  padding-right: 1em;}
+.CtxtMenu_Selection {  right: 40%; width:50%; }
+.CtxtMenu_SelectionBox {  padding: 0em; max-height:20em; max-width: none;  background-color:#FFFFFF;}
+.CtxtMenu_SelectionDivider {  clear: both; border-top: 2px solid #000000;}
+.CtxtMenu_Menu .CtxtMenu_MenuClose {  top:-10px; left:-10px}
+</style><style id="MJX-CHTML-styles">
+mjx-container[jax="CHTML"] {
+  line-height: 0;
+}
+
+mjx-container [space="1"] {
+  margin-left: .111em;
+}
+
+mjx-container [space="2"] {
+  margin-left: .167em;
+}
+
+mjx-container [space="3"] {
+  margin-left: .222em;
+}
+
+mjx-container [space="4"] {
+  margin-left: .278em;
+}
+
+mjx-container [space="5"] {
+  margin-left: .333em;
+}
+
+mjx-container [rspace="1"] {
+  margin-right: .111em;
+}
+
+mjx-container [rspace="2"] {
+  margin-right: .167em;
+}
+
+mjx-container [rspace="3"] {
+  margin-right: .222em;
+}
+
+mjx-container [rspace="4"] {
+  margin-right: .278em;
+}
+
+mjx-container [rspace="5"] {
+  margin-right: .333em;
+}
+
+mjx-container [size="s"] {
+  font-size: 70.7%;
+}
+
+mjx-container [size="ss"] {
+  font-size: 50%;
+}
+
+mjx-container [size="Tn"] {
+  font-size: 60%;
+}
+
+mjx-container [size="sm"] {
+  font-size: 85%;
+}
+
+mjx-container [size="lg"] {
+  font-size: 120%;
+}
+
+mjx-container [size="Lg"] {
+  font-size: 144%;
+}
+
+mjx-container [size="LG"] {
+  font-size: 173%;
+}
+
+mjx-container [size="hg"] {
+  font-size: 207%;
+}
+
+mjx-container [size="HG"] {
+  font-size: 249%;
+}
+
+mjx-container [width="full"] {
+  width: 100%;
+}
+
+mjx-box {
+  display: inline-block;
+}
+
+mjx-block {
+  display: block;
+}
+
+mjx-itable {
+  display: inline-table;
+}
+
+mjx-row {
+  display: table-row;
+}
+
+mjx-row > * {
+  display: table-cell;
+}
+
+mjx-mtext {
+  display: inline-block;
+}
+
+mjx-mstyle {
+  display: inline-block;
+}
+
+mjx-merror {
+  display: inline-block;
+  color: red;
+  background-color: yellow;
+}
+
+mjx-mphantom {
+  visibility: hidden;
+}
+
+_::-webkit-full-page-media, _:future, :root mjx-container {
+  will-change: opacity;
+}
+
+mjx-assistive-mml {
+  position: absolute !important;
+  top: 0px;
+  left: 0px;
+  clip: rect(1px, 1px, 1px, 1px);
+  padding: 1px 0px 0px 0px !important;
+  border: 0px !important;
+  display: block !important;
+  width: auto !important;
+  overflow: hidden !important;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+mjx-assistive-mml[display="block"] {
+  width: 100% !important;
+}
+
+mjx-c::before {
+  display: block;
+  width: 0;
+}
+
+.MJX-TEX {
+  font-family: MJXZERO, MJXTEX;
+}
+
+.TEX-B {
+  font-family: MJXZERO, MJXTEX-B;
+}
+
+.TEX-I {
+  font-family: MJXZERO, MJXTEX-I;
+}
+
+.TEX-MI {
+  font-family: MJXZERO, MJXTEX-MI;
+}
+
+.TEX-BI {
+  font-family: MJXZERO, MJXTEX-BI;
+}
+
+.TEX-S1 {
+  font-family: MJXZERO, MJXTEX-S1;
+}
+
+.TEX-S2 {
+  font-family: MJXZERO, MJXTEX-S2;
+}
+
+.TEX-S3 {
+  font-family: MJXZERO, MJXTEX-S3;
+}
+
+.TEX-S4 {
+  font-family: MJXZERO, MJXTEX-S4;
+}
+
+.TEX-A {
+  font-family: MJXZERO, MJXTEX-A;
+}
+
+.TEX-C {
+  font-family: MJXZERO, MJXTEX-C;
+}
+
+.TEX-CB {
+  font-family: MJXZERO, MJXTEX-CB;
+}
+
+.TEX-FR {
+  font-family: MJXZERO, MJXTEX-FR;
+}
+
+.TEX-FRB {
+  font-family: MJXZERO, MJXTEX-FRB;
+}
+
+.TEX-SS {
+  font-family: MJXZERO, MJXTEX-SS;
+}
+
+.TEX-SSB {
+  font-family: MJXZERO, MJXTEX-SSB;
+}
+
+.TEX-SSI {
+  font-family: MJXZERO, MJXTEX-SSI;
+}
+
+.TEX-SC {
+  font-family: MJXZERO, MJXTEX-SC;
+}
+
+.TEX-T {
+  font-family: MJXZERO, MJXTEX-T;
+}
+
+.TEX-V {
+  font-family: MJXZERO, MJXTEX-V;
+}
+
+.TEX-VB {
+  font-family: MJXZERO, MJXTEX-VB;
+}
+
+mjx-stretchy-v mjx-c, mjx-stretchy-h mjx-c {
+  font-family: MJXZERO, MJXTEX-S1, MJXTEX-S4, MJXTEX, MJXTEX-A ! important;
+}
+
+@font-face /* 0 */ {
+  font-family: MJXZERO;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_Zero.woff") format("woff");
+}
+
+@font-face /* 1 */ {
+  font-family: MJXTEX;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_Main-Regular.woff") format("woff");
+}
+
+@font-face /* 2 */ {
+  font-family: MJXTEX-B;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_Main-Bold.woff") format("woff");
+}
+
+@font-face /* 3 */ {
+  font-family: MJXTEX-I;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_Math-Italic.woff") format("woff");
+}
+
+@font-face /* 4 */ {
+  font-family: MJXTEX-MI;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_Main-Italic.woff") format("woff");
+}
+
+@font-face /* 5 */ {
+  font-family: MJXTEX-BI;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_Math-BoldItalic.woff") format("woff");
+}
+
+@font-face /* 6 */ {
+  font-family: MJXTEX-S1;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_Size1-Regular.woff") format("woff");
+}
+
+@font-face /* 7 */ {
+  font-family: MJXTEX-S2;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_Size2-Regular.woff") format("woff");
+}
+
+@font-face /* 8 */ {
+  font-family: MJXTEX-S3;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_Size3-Regular.woff") format("woff");
+}
+
+@font-face /* 9 */ {
+  font-family: MJXTEX-S4;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_Size4-Regular.woff") format("woff");
+}
+
+@font-face /* 10 */ {
+  font-family: MJXTEX-A;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_AMS-Regular.woff") format("woff");
+}
+
+@font-face /* 11 */ {
+  font-family: MJXTEX-C;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_Calligraphic-Regular.woff") format("woff");
+}
+
+@font-face /* 12 */ {
+  font-family: MJXTEX-CB;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_Calligraphic-Bold.woff") format("woff");
+}
+
+@font-face /* 13 */ {
+  font-family: MJXTEX-FR;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_Fraktur-Regular.woff") format("woff");
+}
+
+@font-face /* 14 */ {
+  font-family: MJXTEX-FRB;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_Fraktur-Bold.woff") format("woff");
+}
+
+@font-face /* 15 */ {
+  font-family: MJXTEX-SS;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_SansSerif-Regular.woff") format("woff");
+}
+
+@font-face /* 16 */ {
+  font-family: MJXTEX-SSB;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_SansSerif-Bold.woff") format("woff");
+}
+
+@font-face /* 17 */ {
+  font-family: MJXTEX-SSI;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_SansSerif-Italic.woff") format("woff");
+}
+
+@font-face /* 18 */ {
+  font-family: MJXTEX-SC;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_Script-Regular.woff") format("woff");
+}
+
+@font-face /* 19 */ {
+  font-family: MJXTEX-T;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_Typewriter-Regular.woff") format("woff");
+}
+
+@font-face /* 20 */ {
+  font-family: MJXTEX-V;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_Vector-Regular.woff") format("woff");
+}
+
+@font-face /* 21 */ {
+  font-family: MJXTEX-VB;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2/MathJax_Vector-Bold.woff") format("woff");
+}
+</style></head>
+<body style="opacity: 1;" data-new-gr-c-s-check-loaded="14.1270.0" data-gr-ext-installed=""><noscript>
+    <style>
+      body {
+        opacity: 1 !important;
+      }
+    </style>
+  </noscript>
+  <script src="/assets/js/headroom.min.js"></script>
+
+<script src="/assets/js/dist/epoch-ui.js"></script>
+
+
+
+<div id="top-nav-bar" class="headroom headroom--top headroom--not-bottom" style="transform: translateY(0px);">
+  <div class="top-strip">
+
+    <div class="navigation">
+      <div class="logo-container">
+        <a class="logo" href="/">
+          <div class="round">
+            <img class="logo-normal" src="/assets/images/epoch-full-standard.svg" alt="Epoch AI's logo">
+            <img class="logo-white" src="/assets/images/epoch-full-white.svg" alt="Epoch AI's logo">
+          </div>
+        </a>
+      </div>
+
+      <div class="wide-menu">
+        
+        
+
+        
+        <div class="menu-item ">
+          <a href="/latest" data-submenu-id="Latest" class="menu-item-link">
+            <span class="menu-item-label">Latest </span>
+          </a>
+          
+        </div>
+        
+        <div class="menu-item has-dropdown">
+          <a href="#" data-submenu-id="Publications &amp; Commentary" class="menu-item-link">
+            <span class="menu-item-label">Publications &amp; Commentary <svg width="13" height="9" class="chevron" viewBox="0 0 13 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0.5 1L6.5 7.5L12.5 1" stroke="#07171A" stroke-linecap="round"></path>
+              </svg></span>
+          </a>
+          
+          <div class="submenu" data-submenu-id="Publications &amp; Commentary">
+            
+              
+                <a href="/blog" class="submenu-item">Papers &amp; Reports</a>
+              
+            
+              
+                <a href="/gradient-updates" class="submenu-item">Newsletter</a>
+              
+            
+              
+                <a href="/epoch-after-hours" class="submenu-item">Podcast</a>
+              
+            
+          </div>
+          
+        </div>
+        
+        <div class="menu-item has-dropdown">
+          <a href="#" data-submenu-id="Data &amp; Resources" class="menu-item-link">
+            <span class="menu-item-label">Data &amp; Resources <svg width="13" height="9" class="chevron" viewBox="0 0 13 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0.5 1L6.5 7.5L12.5 1" stroke="#07171A" stroke-linecap="round"></path>
+              </svg></span>
+          </a>
+          
+          <div class="submenu" data-submenu-id="Data &amp; Resources">
+            
+              
+                <div class="submenu-column">
+                  <div class="section-title">Datasets</div>
+                  
+                  <a href="/data" class="submenu-item">Overview</a>
+                  
+                  <a href="/benchmarks" class="submenu-item">Benchmarking</a>
+                  
+                  <a href="/data/ai-models" class="submenu-item">Models</a>
+                  
+                  <a href="/data/data-centers" class="submenu-item">Frontier Data Centers</a>
+                  
+                  <a href="/data/machine-learning-hardware" class="submenu-item">Hardware</a>
+                  
+                  <a href="/data/ai-companies" class="submenu-item">Companies</a>
+                  
+                  <a href="/data/ai-chip-sales" class="submenu-item">Chip Sales</a>
+                  
+                  <a href="/data/polling" class="submenu-item">Polling</a>
+                  
+                </div>
+              
+            
+              
+                <div class="submenu-column">
+                  <div class="section-title">Resources</div>
+                  
+                  <a href="/trends" class="submenu-item">AI Trends &amp; Statistics</a>
+                  
+                  <a href="/data-insights" class="submenu-item">Data Insights</a>
+                  
+                </div>
+              
+            
+          </div>
+          
+        </div>
+        
+        <div class="menu-item has-dropdown">
+          <a href="#" data-submenu-id="Projects" class="menu-item-link">
+            <span class="menu-item-label">Projects <svg width="13" height="9" class="chevron" viewBox="0 0 13 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0.5 1L6.5 7.5L12.5 1" stroke="#07171A" stroke-linecap="round"></path>
+              </svg></span>
+          </a>
+          
+          <div class="submenu" data-submenu-id="Projects">
+            
+              
+                <a href="/frontiermath" class="submenu-item">FrontierMath</a>
+              
+            
+              
+                <a href="/gate" class="submenu-item">GATE Playground</a>
+              
+            
+              
+                <a href="/tools/distributed-training" class="submenu-item">Distributed Training</a>
+              
+            
+              
+                <a href="/tools/model-counts" class="submenu-item">Model Counts</a>
+              
+            
+          </div>
+          
+        </div>
+        
+        <div class="menu-item has-dropdown">
+          <a href="#" data-submenu-id="About" class="menu-item-link">
+            <span class="menu-item-label">About <svg width="13" height="9" class="chevron" viewBox="0 0 13 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0.5 1L6.5 7.5L12.5 1" stroke="#07171A" stroke-linecap="round"></path>
+              </svg></span>
+          </a>
+          
+          <div class="submenu" data-submenu-id="About">
+            
+              
+                <a href="/about" class="submenu-item">About Us</a>
+              
+            
+              
+                <a href="/team" class="submenu-item">Our Team</a>
+              
+            
+              
+                <a href="/careers" class="submenu-item">Careers</a>
+              
+            
+              
+                <a href="/consultations" class="submenu-item">Consultations</a>
+              
+            
+              
+                <a href="/our-funding" class="submenu-item">Our Funding</a>
+              
+            
+              
+                <a href="/donate" class="submenu-item">Donate</a>
+              
+            
+          </div>
+          
+        </div>
+        
+        <div class="menu-item ">
+          <a href="mailto:info@epoch.ai" data-submenu-id="Contact" class="menu-item-link" target="_blank" rel="noopener">
+            <span class="menu-item-label">Contact </span>
+          </a>
+          
+        </div>
+        
+        <a href="/search" class="menu-item search-menu-item">
+          <div class="loupe-container">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M14.1931 5.58187C16.525 7.91369 16.525 11.6943 14.1931 14.0261C11.8613 16.358 8.08069 16.358 5.74887 14.0261C3.41704 11.6943 3.41704 7.91369 5.74887 5.58187C8.08069 3.25005 11.8613 3.25005 14.1931 5.58187" stroke="#091D21" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M14.1501 14.06L20.0001 19.99" stroke="#091D21" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+              
+
+          </div>
+        </a>
+      </div>
+
+      <div class="narrow-menu">
+        <div class="narrow-menu-contents">
+
+          <div class="narrow-menu-bundle">
+            <a href="/search" class="menu-item search-menu-item">
+              <div class="loupe-container">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M14.1931 5.58187C16.525 7.91369 16.525 11.6943 14.1931 14.0261C11.8613 16.358 8.08069 16.358 5.74887 14.0261C3.41704 11.6943 3.41704 7.91369 5.74887 5.58187C8.08069 3.25005 11.8613 3.25005 14.1931 5.58187" stroke="#091D21" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <path d="M14.1501 14.06L20.0001 19.99" stroke="#091D21" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                  
+
+              </div>
+            </a>
+            <div id="open-menu-button" class=" narrow-menu-container">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3 12H21M3 6H21M3 18H21" stroke="#162B32" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+<div class="sidebar" style="transform: translateX(100%);">
+  <div class="menu-header">
+    <div class="logo-container">
+      <a class="logo" href="/">
+        <div class="round">
+          <img class="logo-normal" src="/assets/images/epoch-full-standard.svg" alt="Epoch AI's logo">
+          <img class="logo-white" src="/assets/images/epoch-full-white.svg" alt="Epoch AI's logo">
+        </div>
+      </a>
+    </div>
+    <button class="close-button">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M13 1L1 13M1 1L13 13" stroke="#162B32" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        
+    </button>
+  </div>
+  <div class="menu-list-container">
+
+  <div class="menu-list next" data-parent-id="null" data-level-id="Root"><ul><li><a href="/latest" class="menu-item"><span class="menu-item-label">Latest</span></a></li><li><a href="javascript:void(0)" class="menu-item" data-submenu-id="Root-Publications &amp; Commentary">
+                <span class="menu-item-label">Publications &amp; Commentary</span>
+                <svg class="chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9 18L15 12L9 6" stroke="#07171A" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </a></li><li><a href="javascript:void(0)" class="menu-item" data-submenu-id="Root-Data &amp; Resources">
+                <span class="menu-item-label">Data &amp; Resources</span>
+                <svg class="chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9 18L15 12L9 6" stroke="#07171A" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </a></li><li><a href="javascript:void(0)" class="menu-item" data-submenu-id="Root-Projects">
+                <span class="menu-item-label">Projects</span>
+                <svg class="chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9 18L15 12L9 6" stroke="#07171A" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </a></li><li><a href="javascript:void(0)" class="menu-item" data-submenu-id="Root-About">
+                <span class="menu-item-label">About</span>
+                <svg class="chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9 18L15 12L9 6" stroke="#07171A" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </a></li><li><a href="mailto:info@epoch.ai" class="menu-item" target="_blank" rel="noopener"><span class="menu-item-label">Contact</span></a></li></ul></div><div class="menu-list next" data-parent-id="Root" data-level-id="Root-Publications &amp; Commentary"><div class="menu-list-title">
+          <a href="javascript:void(0)" class="menu-item">
+            <svg class="chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 18L15 12L9 6" stroke="#07171A" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
+              <span class="menu-item-label">Publications &amp; Commentary</span>
+            </a>
+          </div><ul><li><a href="/blog" class="menu-item"><span class="menu-item-label">Papers &amp; Reports</span></a></li><li><a href="/gradient-updates" class="menu-item"><span class="menu-item-label">Newsletter</span></a></li><li><a href="/epoch-after-hours" class="menu-item"><span class="menu-item-label">Podcast</span></a></li></ul></div><div class="menu-list prev" data-parent-id="Root" data-level-id="Root-Data &amp; Resources"><div class="menu-list-title">
+          <a href="javascript:void(0)" class="menu-item">
+            <svg class="chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 18L15 12L9 6" stroke="#07171A" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
+              <span class="menu-item-label">Data &amp; Resources</span>
+            </a>
+          </div><div class="menu-columns-container"><div class="menu-section"><ul><li><span class="section-title ">Datasets</span></li><li><a href="/data" class="menu-item"><span class="menu-item-label">Overview</span></a></li><li><a href="/benchmarks" class="menu-item"><span class="menu-item-label">Benchmarking</span></a></li><li><a href="/data/ai-models" class="menu-item"><span class="menu-item-label">Models</span></a></li><li><a href="/data/data-centers" class="menu-item"><span class="menu-item-label">Frontier Data Centers</span></a></li><li><a href="/data/machine-learning-hardware" class="menu-item"><span class="menu-item-label">Hardware</span></a></li><li><a href="/data/ai-companies" class="menu-item"><span class="menu-item-label">Companies</span></a></li><li><a href="/data/ai-chip-sales" class="menu-item"><span class="menu-item-label">Chip Sales</span></a></li><li><a href="/data/polling" class="menu-item"><span class="menu-item-label">Polling</span></a></li></ul></div><div class="menu-section"><ul><li><span class="section-title ">Resources</span></li><li><a href="/trends" class="menu-item"><span class="menu-item-label">AI Trends &amp; Statistics</span></a></li><li><a href="/data-insights" class="menu-item"><span class="menu-item-label">Data Insights</span></a></li></ul></div></div></div><div class="menu-list active" data-parent-id="Root-Data &amp; Resources" data-level-id="Root-Data &amp; Resources-Datasets"><div class="menu-list-title">
+          <a href="javascript:void(0)" class="menu-item">
+            <svg class="chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 18L15 12L9 6" stroke="#07171A" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
+              <span class="menu-item-label">Datasets</span>
+            </a>
+          </div><ul><li><a href="/data" class="menu-item"><span class="menu-item-label">Overview</span></a></li><li><a href="/benchmarks" class="menu-item"><span class="menu-item-label">Benchmarking</span></a></li><li><a href="/data/ai-models" class="menu-item"><span class="menu-item-label">Models</span></a></li><li><a href="/data/data-centers" class="menu-item"><span class="menu-item-label">Frontier Data Centers</span></a></li><li><a href="/data/machine-learning-hardware" class="menu-item"><span class="menu-item-label">Hardware</span></a></li><li><a href="/data/ai-companies" class="menu-item"><span class="menu-item-label">Companies</span></a></li><li><a href="/data/ai-chip-sales" class="menu-item"><span class="menu-item-label">Chip Sales</span></a></li><li><a href="/data/polling" class="menu-item"><span class="menu-item-label">Polling</span></a></li></ul></div><div class="menu-list next" data-parent-id="Root-Data &amp; Resources" data-level-id="Root-Data &amp; Resources-Resources"><div class="menu-list-title">
+          <a href="javascript:void(0)" class="menu-item">
+            <svg class="chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 18L15 12L9 6" stroke="#07171A" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
+              <span class="menu-item-label">Resources</span>
+            </a>
+          </div><ul><li><a href="/trends" class="menu-item"><span class="menu-item-label">AI Trends &amp; Statistics</span></a></li><li><a href="/data-insights" class="menu-item"><span class="menu-item-label">Data Insights</span></a></li></ul></div><div class="menu-list next" data-parent-id="Root" data-level-id="Root-Projects"><div class="menu-list-title">
+          <a href="javascript:void(0)" class="menu-item">
+            <svg class="chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 18L15 12L9 6" stroke="#07171A" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
+              <span class="menu-item-label">Projects</span>
+            </a>
+          </div><ul><li><a href="javascript:void(0)" class="menu-item" data-submenu-id="Root-Projects-FrontierMath">
+                <span class="menu-item-label">FrontierMath</span>
+                <svg class="chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9 18L15 12L9 6" stroke="#07171A" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </a></li><li><a href="/gate" class="menu-item"><span class="menu-item-label">GATE Playground</span></a></li><li><a href="/tools/distributed-training" class="menu-item"><span class="menu-item-label">Distributed Training</span></a></li><li><a href="/tools/model-counts" class="menu-item"><span class="menu-item-label">Model Counts</span></a></li></ul></div><div class="menu-list next" data-parent-id="Root-Projects" data-level-id="Root-Projects-FrontierMath"><div class="menu-list-title">
+          <a href="javascript:void(0)" class="menu-item">
+            <svg class="chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 18L15 12L9 6" stroke="#07171A" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
+              <span class="menu-item-label">FrontierMath</span>
+            </a>
+          </div><ul><li><a href="/frontiermath" class="menu-item"><span class="menu-item-label">FrontierMath Results</span></a></li><li><a href="/frontiermath/about" class="menu-item"><span class="menu-item-label">About FrontierMath</span></a></li><li><a href="/frontiermath/benchmark-problems" class="menu-item"><span class="menu-item-label">Sample Problems</span></a></li><li><a href="https://arxiv.org/abs/2411.04872" class="menu-item" target="_blank" rel="noopener noreferrer"><span class="menu-item-label">Paper</span></a></li></ul></div><div class="menu-list next" data-parent-id="Root" data-level-id="Root-About"><div class="menu-list-title">
+          <a href="javascript:void(0)" class="menu-item">
+            <svg class="chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 18L15 12L9 6" stroke="#07171A" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
+              <span class="menu-item-label">About</span>
+            </a>
+          </div><ul><li><a href="/about" class="menu-item"><span class="menu-item-label">About Us</span></a></li><li><a href="/team" class="menu-item"><span class="menu-item-label">Our Team</span></a></li><li><a href="/careers" class="menu-item"><span class="menu-item-label">Careers</span></a></li><li><a href="/consultations" class="menu-item"><span class="menu-item-label">Consultations</span></a></li><li><a href="/our-funding" class="menu-item"><span class="menu-item-label">Our Funding</span></a></li><li><a href="/donate" class="menu-item"><span class="menu-item-label">Donate</span></a></li></ul></div></div>
+</div>
+<div class="sidebar-overlay" style="display: none;"></div>
+
+<script>
+'use strict';
+
+let addNavBarAnimationListener;
+let addNavBarDisplacement;
+
+let freezeNavBar = null;
+let unfreezeNavBar = null;
+let unfreezeNavBarOnScrollStop = null;
+
+document.documentElement.style.setProperty('--current-header-height', '64px');
+document.documentElement.style.setProperty('--current-header-position', '0');
+
+let navBarHeight = 64;
+
+{
+  // Animates an element between two points, for the nav bar
+  // TODO: Maybe we should have used a library
+  class RangeAnimator {
+    constructor(config) {
+      let defaults = {
+        range: [0, 1],
+        durationMs: 5000,
+        onUpdate: (offset) => {},
+      };
+
+      this.config = {...defaults, ...config};
+
+      this.alpha = 0; // current position in the range, from 0 to 1
+      this.targetAlpha = 0;
+    }
+
+    // Move smoothly to the start position
+    moveToStart() {
+      this.targetAlpha = 0;
+      this.move();
+    }
+
+    // Move smoothly to the end position
+    moveToEnd() {
+      this.targetAlpha = 1;
+      this.move();
+    }
+
+    // Move instantaneously to the start position
+    setToStart() {
+      this.targetAlpha = 0;
+      this.setAlpha(0);
+    }
+
+    // Move instantaneously to the end position
+    setToEnd() {
+      this.targetAlpha = 1;
+      this.setAlpha(1);
+    }
+
+    setAlpha(alpha) {
+      if (alpha < 0) alpha = 0;
+      if (alpha > 1) alpha = 1;
+
+      this.alpha = alpha;
+
+      let offset = this.config.range[0] + (this.config.range[1] - this.config.range[0]) * this.alpha;
+      this.config.onUpdate(offset, alpha);
+    }
+
+    // Move alpha towards targetAlpha
+    move() {
+      if (!this.animating) {
+        this.animating = true;
+
+        let prevT = Date.now();
+
+        function update(t) {
+          let dt = t - prevT;
+          prevT = t;
+
+          let newAlpha = this.alpha + dt / this.config.durationMs * Math.sign(this.targetAlpha - this.alpha);
+          this.setAlpha(newAlpha);
+
+          if (this.alpha != this.targetAlpha) {
+            requestAnimationFrame(update.bind(this));
+          } else {
+            this.animating = false;
+          }
+        }
+
+        requestAnimationFrame(update.bind(this));
+      }
+    }
+  }
+
+  let animationNavBarCallbacks = [];
+  addNavBarAnimationListener = (callback) => {
+    animationNavBarCallbacks.push(callback);
+  };
+
+  addNavBarAnimationListener((offset, position) => {
+    let height = navBarHeight + offset;
+    document.documentElement.style.setProperty('--current-header-height', `${height}px`);
+    document.documentElement.style.setProperty('--current-header-position', position.toString());
+  })
+
+  addNavBarDisplacement = (node) => {
+    function update() {
+      let navBar = document.getElementById('top-nav-bar');
+      let container = node.parentElement;
+
+      let navBarBounds = navBar.getBoundingClientRect();
+      let containerBounds = container.getBoundingClientRect();
+      let effectiveNavBarHeight = navBarBounds.bottom;
+
+      let displacement = navBarBounds.bottom - containerBounds.top;
+      if (displacement < 0) displacement = 0;
+      if (displacement > effectiveNavBarHeight) displacement = effectiveNavBarHeight;
+
+      node.style.setProperty('--displacement', `${displacement}px`);
+    }
+
+    addNavBarAnimationListener(update);
+    update();
+  };
+
+  document.addEventListener("DOMContentLoaded", (event) => {
+    let navBar = document.getElementById('top-nav-bar');
+
+    let animator = new RangeAnimator({
+      range: [0, -navBarHeight],
+      durationMs: 200,
+      onUpdate: (offset, alpha) => {
+        navBar.style.transform = `translateY(${offset}px)`;
+        for (let callback of animationNavBarCallbacks) {
+          callback(offset, alpha);
+        }
+      },
+    });
+
+    let innerNavBar = document.getElementById('inner-nav-bar');
+    if (innerNavBar) {
+      function updateInnerNavBar() {
+        const navBarBottom = navBar.getBoundingClientRect().bottom;
+        innerNavBar.style.top = `${navBarBottom}px`;
+      }
+
+      // Move sub navigation bars when the main nav bar moves up and down
+      addNavBarAnimationListener((offset) => {
+        updateInnerNavBar();
+      });
+
+      // Listen for changes in the nav bar position
+      document.addEventListener('scroll', () => {
+        updateInnerNavBar();
+      });
+    }
+
+    let toc = document.querySelector('.toc');
+    if (toc) {
+      let tocNavContainer = document.querySelector('.nav-container');
+      if (tocNavContainer) {
+        let tocListContainer = document.querySelector('.toc-list-container');
+        let baseTop = parseFloat(getComputedStyle(tocNavContainer).top);
+
+        function update() {
+          let navBarBottom = navBar.getBoundingClientRect().bottom;
+          if (innerNavBar) {
+            navBarBottom = Math.max(navBarBottom, innerNavBar.getBoundingClientRect().bottom);
+          }
+
+          tocNavContainer.style.top = `${baseTop + navBarBottom}px`;
+          tocNavContainer.style.setProperty('--displacement', `${navBarBottom}px`);
+
+          // Instantaneous transition
+          tocListContainer.style.transition = "none";
+          setTimeout(() => {
+            tocListContainer.style.transition = null;
+          });
+        }
+
+        addNavBarAnimationListener(update);
+        if (innerNavBar) {
+          document.addEventListener('scroll', update);
+        }
+        update();
+      }
+    }
+
+    let fixed = false;
+    let headroom  = new Headroom(navBar, {
+      offset: 81,
+      tolerance: {
+        up: 50,
+        down: 0,
+      },
+
+      onPin: () => {
+        if (!fixed) {
+          animator.moveToStart();
+        }
+      },
+
+      onUnpin: () => {
+        if (!fixed) {
+          animator.moveToEnd();
+        }
+      },
+
+      onTop : () => {
+        animator.setToStart();
+        fixed = true;
+      },
+
+      onNotTop : () => {
+        fixed = false;
+      },
+    });
+    headroom.init();
+
+    freezeNavBar = () => {
+      headroom.freeze();
+    };
+
+    unfreezeNavBar = () => {
+      headroom.unfreeze();
+    };
+
+    // Burger menu
+
+    let narrowMenuContents = navBar.querySelector('.narrow-menu-contents');
+    let closeMenu = document.getElementById('close-menu-button');
+
+
+
+    // Handle opening and closing the top navigation bar
+    let topNavBar = document.getElementById("top-nav-bar");
+    let searchOverlay = document.getElementById("search-overlay");
+
+    searchOverlay.addEventListener('enter-fullscreen', () => {
+      headroom.unfreeze();
+      document.querySelector('#top-nav-bar .narrow-menu').classList.remove('open');
+    });
+
+    topNavBar.querySelectorAll('.search-menu-item').forEach(searchItem => searchItem.addEventListener("click", (e) => {
+      let modifier = (e.shiftKey || e.ctrlKey || e.metaKey || e.altKey);
+      if (!searchOverlay.classList.contains('fullscreen') && !modifier) {
+        e.preventDefault();
+        let opened = searchOverlay.classList.contains("opened");
+        if (opened) {
+          closeSearch();
+        } else {
+          openSearch();
+        }
+      }
+    }));
+
+    document.body.addEventListener('keydown', (e) => {
+      if (e.key == "Escape") {
+        if (!searchOverlay.classList.contains("fullscreen")) {
+          closeSearch();
+        }
+      }
+    });
+
+    function openSearch() {
+      headroom.pin();
+      headroom.freeze();
+
+      searchOverlay.dispatchEvent(new CustomEvent("open"));
+    }
+
+    function closeSearch() {
+      searchOverlay.dispatchEvent(new CustomEvent("close"));
+    }
+  });
+
+  let prevScroll = 0;
+
+  unfreezeNavBarOnScrollStop = function() {
+    prevScroll = window.scrollY;
+    setTimeout(unfreezeNavBarOnScrollStopAux, 100);
+  }
+
+  function unfreezeNavBarOnScrollStopAux() {
+    let currentScroll = window.scrollY;
+    if (prevScroll == currentScroll) {
+      unfreezeNavBar();
+    } else {
+      prevScroll = currentScroll;
+      setTimeout(unfreezeNavBarOnScrollStopAux, 100);
+    }
+  }
+}
+</script>
+
+
+<script>
+  // Store navigation data in a JavaScript object
+  const menuData = [{"label":"Latest","url":"/latest"},{"label":"Publications & Commentary","subitems":[{"label":"Papers & Reports","url":"/blog"},{"label":"Newsletter","url":"/gradient-updates"},{"label":"Podcast","url":"/epoch-after-hours"}]},{"label":"Data & Resources","columns":true,"subitems":[{"label":"Datasets","section":true,"subitems":[{"label":"Overview","url":"/data"},{"label":"Benchmarking","url":"/benchmarks"},{"label":"Models","url":"/data/ai-models"},{"label":"Frontier Data Centers","url":"/data/data-centers"},{"label":"Hardware","url":"/data/machine-learning-hardware"},{"label":"Companies","url":"/data/ai-companies"},{"label":"Chip Sales","url":"/data/ai-chip-sales"},{"label":"Polling","url":"/data/polling"}]},{"label":"Resources","section":true,"subitems":[{"label":"AI Trends & Statistics","url":"/trends"},{"label":"Data Insights","url":"/data-insights"}]}]},{"label":"Projects","subitems":[{"label":"FrontierMath","url":"/frontiermath","subitems":[{"label":"FrontierMath Results","url":"/frontiermath"},{"label":"About FrontierMath","url":"/frontiermath/about"},{"label":"Sample Problems","url":"/frontiermath/benchmark-problems"},{"label":"Paper","external":true,"url":"https://arxiv.org/abs/2411.04872"}]},{"label":"GATE Playground","url":"/gate"},{"label":"Distributed Training","url":"/tools/distributed-training"},{"label":"Model Counts","url":"/tools/model-counts"}]},{"label":"About","subitems":[{"label":"About Us","url":"/about"},{"label":"Our Team","url":"/team"},{"label":"Careers","url":"/careers"},{"label":"Consultations","url":"/consultations"},{"label":"Our Funding","url":"/our-funding"},{"label":"Donate","url":"/donate"}]},{"label":"Contact","url":"mailto:info@epoch.ai"}];
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const menuContainer = document.querySelector(".menu-list-container");
+    const sidebar = document.querySelector(".sidebar");
+    const sidebarOverlay = document.querySelector(".sidebar-overlay");
+    const openMenuBtn = document.querySelector("#open-menu-button");
+    const closeMenuBtn = document.querySelector(".sidebar .close-button");
+    const searchOverlay = document.getElementById("search-overlay");
+    const searchButton = document.querySelector(".wide-menu .search-menu-item");
+    const currentPath = window.location.pathname;
+    // Function to show sidebar
+    function showSidebar() {
+      // Close search if it's open
+      if (searchOverlay && document.location.pathname != "/search") {
+        // Remove fullscreen class
+        searchOverlay.classList.remove("fullscreen");
+        // Dispatch close event
+        searchOverlay.dispatchEvent(new CustomEvent("close"));
+        // Reset current menu item
+        const currentDir = document.querySelector(".current-dir");
+        if (currentDir) {
+          currentDir.classList.add("current-menu-item");
+        }
+        document.querySelector(".search-menu-item")?.classList.remove("current-menu-item");
+      }
+
+      sidebar.style.transform = "translateX(0)";
+      sidebarOverlay.style.display = "block";
+      document.body.style.overflow = "hidden";
+    }
+
+    // Function to hide sidebar
+    function hideSidebar() {
+      sidebar.style.transform = "translateX(100%)";
+      sidebarOverlay.style.display = "none";
+      document.body.style.overflow = "";
+    }
+
+    // Function to check window width and hide sidebar if needed
+    function checkWindowWidth() {
+      if (window.innerWidth >= 1145) {
+        hideSidebar();
+      }
+    }
+
+    // Event listeners for sidebar controls
+    openMenuBtn?.addEventListener("click", showSidebar);
+    closeMenuBtn?.addEventListener("click", hideSidebar);
+    sidebarOverlay?.addEventListener("click", hideSidebar);
+
+    // Watch window resize
+    window.addEventListener("resize", checkWindowWidth);
+
+    // Initial check
+    checkWindowWidth();
+
+    function extractMenuSteps(menu, parentStep = null, steps = {}, stepTitle = "Root") {
+      const currentStep = {
+        title: stepTitle,
+        parent: parentStep,
+        items: menu.map(item => ({
+          label: item.label,
+          url: item.url || null,
+          external: item.external || false,
+          hasSubitems: !!item.subitems,
+          isSection: item.section || false,
+          hasColumns: item.columns || false
+        }))
+      };
+
+      const stepId = parentStep ? `${parentStep}-${stepTitle}` : stepTitle;
+      steps[stepId] = currentStep;
+
+      menu.forEach(item => {
+        if (item.subitems) {
+          extractMenuSteps(item.subitems, stepId, steps, item.label);
+        }
+      });
+
+      return steps;
+    }
+
+    const steps = extractMenuSteps(menuData);
+    function renderMenu(steps) {
+      Object.entries(steps).forEach(([key, step]) => {
+        const menuList = document.createElement("div");
+        menuList.classList.add("menu-list");
+        menuList.dataset.parentId = step.parent;
+        menuList.dataset.levelId = key;
+
+        if (step.parent) {
+          const menuTitle = document.createElement("div");
+          menuTitle.classList.add("menu-list-title");
+          menuTitle.innerHTML = `
+          <a href="javascript:void(0)" class="menu-item">
+            <svg class="chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 18L15 12L9 6" stroke="#07171A" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="menu-item-label">${step.title}</span>
+            </a>
+          `;
+          menuList.appendChild(menuTitle);
+        }
+
+        // Check if this is a columns-layout step
+        const parentStep = step.parent ? steps[step.parent] : null;
+        const parentItem = parentStep ? parentStep.items.find(item => item.label === step.title) : null;
+        const isColumnsLayout = parentItem && parentItem.hasColumns;
+
+        if (isColumnsLayout && step.items.some(item => item.isSection)) {
+          // Render for columns layout with sections
+          const sectionsContainer = document.createElement("div");
+          sectionsContainer.classList.add("menu-columns-container");
+          
+          // Filter out section items
+          const sectionItems = step.items.filter(item => item.isSection);
+          
+          sectionItems.forEach(sectionItem => {
+            const sectionDiv = document.createElement("div");
+            sectionDiv.classList.add("menu-section");
+            
+            // Find submenu for this section
+            const sectionSubmenuId = `${key}-${sectionItem.label}`;
+            const sectionSubmenu = steps[sectionSubmenuId];
+            
+            if (sectionSubmenu) {
+              const sectionList = document.createElement("ul");
+              
+              // Add section title as the first li element with clickable link
+              const sectionTitleItem = document.createElement("li");
+              const sectionTitleText = document.createElement("span");
+              sectionTitleText.className = "section-title ";
+              sectionTitleText.innerHTML = sectionItem.label;
+              sectionTitleItem.appendChild(sectionTitleText);
+              sectionList.appendChild(sectionTitleItem);
+              
+              // Add the submenu items
+              sectionSubmenu.items.forEach(subItem => {
+                const listItem = document.createElement("li");
+                const link = document.createElement("a");
+                link.href = subItem.url || "#";
+                link.className = "menu-item";
+                link.innerHTML = `<span class="menu-item-label">${subItem.label}</span>`;
+                
+                if (subItem.external) {
+                  link.target = "_blank";
+                  link.rel = "noopener noreferrer";
+                }
+                
+                listItem.appendChild(link);
+                sectionList.appendChild(listItem);
+              });
+              
+              sectionDiv.appendChild(sectionList);
+            }
+            
+            sectionsContainer.appendChild(sectionDiv);
+          });
+          
+          menuList.appendChild(sectionsContainer);
+        } else {
+          // Standard menu rendering
+          const navUl = document.createElement("ul");
+
+          step.items.forEach(item => {
+            let submenu = null;
+            let listItem = document.createElement("li");
+            
+            if (item.hasSubitems) {
+              if (step.parent) {
+                submenu = step.parent + "-" + step.title + "-" + item.label;
+              } else {
+                submenu = step.title + "-" + item.label;
+              }
+              
+              const link = document.createElement("a");
+              link.href = "javascript:void(0)";
+              link.className = "menu-item";
+              link.dataset.submenuId = submenu;
+              link.innerHTML = `
+                <span class="menu-item-label">${item.label}</span>
+                <svg class="chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9 18L15 12L9 6" stroke="#07171A" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              `;
+              
+              listItem.appendChild(link);
+            } else {
+              const link = document.createElement("a");
+              link.href = item.url || "#";
+              link.className = "menu-item";
+              link.innerHTML = `<span class="menu-item-label">${item.label}</span>`;
+              
+              if (item.external) {
+                link.target = "_blank";
+                link.rel = "noopener noreferrer";
+              }
+              
+              listItem.appendChild(link);
+            }
+            
+            navUl.appendChild(listItem);
+          });
+
+          menuList.appendChild(navUl);
+        }
+        
+        menuContainer.appendChild(menuList);
+      });
+    }
+
+    renderMenu(steps);
+
+    const currentDir = "/data";
+    const currentPage = "/data";
+    const menus = document.querySelectorAll(".menu-list");
+
+    // Function to find menu ID containing a specific URL
+    function findMenuIdForUrl(url, menuData, path = ["Root"]) {
+      // Check if this is a directory URL (ends with /)
+      const isDirectory = url.endsWith('/');
+      const urlToMatch = isDirectory ? url : url + '/';
+
+      // Check direct items in this level
+      for (const item of menuData) {
+        const itemUrl = item.url?.endsWith('/') ? item.url : item.url + '/';
+
+        // If URL matches this item
+        if (itemUrl === urlToMatch && !item.subitems) {
+          return path.join("-");
+        }
+
+        // If this item has subitems, recursively check them
+        if (item.subitems) {
+          const newPath = [...path, item.label];
+          const foundId = findMenuIdForUrl(url, item.subitems, newPath);
+          if (foundId) return foundId;
+        }
+      }
+
+      return null;
+    }
+    // Find the correct menu ID based on current page or directory
+    let currentMenuId = findMenuIdForUrl(currentPage, menuData) || "Root";
+
+    // Function to reset menu classes
+    function resetMenuClasses() {
+      menus.forEach(menu => {
+        menu.classList.remove("active", "prev", "next");
+      });
+    }
+
+    function activateMenu(menuId) {
+      resetMenuClasses();
+
+      const activateMenu = steps[menuId];
+      menus.forEach(menu => {
+        if (menu.dataset.levelId === menuId) {
+          menu.classList.add("active");
+        } else if (menu.dataset.levelId === activateMenu.parent) {
+          menu.classList.add("prev");
+        } else if (menu.dataset.parentId === menuId) {
+          menu.classList.add("next");
+        } else {
+          menu.classList.add("next");
+        }
+      });
+
+      currentMenuId = menuId;
+    }
+
+    menuContainer.addEventListener("click", event => {
+      const submenuLink = event.target.closest(".menu-item[data-submenu-id]");
+      if (submenuLink) {
+        const submenuId = submenuLink.dataset.submenuId;
+        activateMenu(submenuId);
+      }
+
+      const backButton = event.target.closest(".menu-list-title");
+      if (backButton && backButton.parentElement.dataset.parentId) {
+        const parentId = backButton.parentElement.dataset.parentId;
+        activateMenu(parentId);
+      }
+    });
+
+    activateMenu(currentMenuId);
+  });
+
+
+</script>
+<div class="body-filling">
+      <script src="/assets/js/make-clickable.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/algoliasearch@4.19.1/dist/algoliasearch-lite.umd.js" integrity="sha256-qzlNbRtZWHoUV5I2mI2t9QR7oYXlS9oNctX+0pECXI0=" crossorigin="anonymous"></script>
+      <script src="/assets/components/search-bar/search-bar.js"></script>
+      <link rel="stylesheet" href="/assets/components/search-bar/search-bar.css">
+
+      <script>
+document.addEventListener('DOMContentLoaded', function() {
+  for (let link of document.querySelectorAll('a')) {
+    // Skip javascript:void(0) links
+    if (link.href === 'javascript:void(0)' || link.getAttribute('href') === 'javascript:void(0)') {
+      continue;
+    }
+    
+    // Handle external links
+    if (link.hostname !== window.location.hostname) {
+      if (!link.target) {
+        link.target = '_blank';
+        link.rel = 'noopener';
+      }
+    }
+  }
+});
+</script>
+
+
+      <div id="search-overlay" class="hidden" data-loaded="true">
+  <div class="search-results-pan-container">
+    <div class="search-bar-container">
+      <div class="search-bar-placeholder">
+        <img class="loupe-icon" src="/assets/images/icons/Search-Loupe-2.svg">
+        Search epoch.ai
+      </div>
+      <input class="search-bar">
+      <a class="search-button button filled-light-green-button" href="/search">Search</a>
+    </div>
+
+    <div class="search-results-container-wrapper hidden">
+      <div class="search-results-container">
+        <div class="results-header no-results">
+          Enter a query to search for results
+        </div>
+        <div class="search-results-wrapper hidden">
+          <div class="search-results">
+          </div>
+
+          <script src="/assets/components/page-selector/page-selector.js"></script>
+          <link rel="stylesheet" href="/assets/components/page-selector/page-selector.css">
+          <div class="no-search-index page-selector" data-items-per-page="10" data-num-items="30" data-current-page="1" data-num-pages="3">
+        <button role="button" class="button filled-light-green-button prev-button disabled">Previous</button>
+        <div class="button outline-thin-button page-button selected" role="button" data-page="1">1</div><span class="ellipsis-prev hidden">...</span><div class="button outline-thin-button page-button" role="button" data-page="2">2</div><span class="ellipsis-next hidden">...</span><div class="button outline-thin-button page-button" role="button" data-page="3">3</div><button role="button" class="button filled-light-green-button next-button">Next</button>
+      </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+      <div class="page-content">
+        
+        <script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "DataCatalog",
+  "@id": "https://epoch.ai/data",
+  "name": "Data on the trajectory of AI",
+  "url": "https://epoch.ai/data",
+  "description": "Epoch AI collects key data on machine learning models from 1950 to the present to analyze historical and contemporary progress in artificial intelligence. Our databases are a valuable resource for policymakers, researchers, and stakeholders to foster responsible AI development and deployment.",
+  "publisher": {
+    "@type": "ResearchOrganization",
+    "name": "Epoch AI",
+    "legalName": "Epoch Artificial Intelligence, Inc.",
+    "alternateName": "Epoch",
+    "description": "Epoch AI is a research institute investigating key trends and questions that will shape the trajectory and governance of AI",
+    "url": "https://epoch.ai/",
+    "logo": "https://epoch.ai/assets/images/epoch-full-standard.svg"
+  },
+  "dataset": [
+    {
+      "@type": "Dataset",
+      "@id": "https://epoch.ai/data/notable-ai-models",
+      "name": "Notable AI Models",
+      "description": "Our most comprehensive database of AI models, containing over 800 models that are state of the art, highly cited, or otherwise historically notable. It tracks key factors driving machine learning progress and includes over 300 training compute estimates.",
+      "url": "https://epoch.ai/data/ai-models?subset=notable"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://epoch.ai/data/large-scale-ai-models",
+      "name": "Large-Scale AI Models",
+      "description": "Large-Scale AI Models database documenting over 200 models trained with more than 10²³ floating point operations, at the leading edge of scale and capabilities.",
+      "url": "https://epoch.ai/data/ai-models?subset=large-scale"
+    }
+  ]
+}
+</script>
+
+<div class="heading">
+  <h1>Data on AI</h1>
+  <p>Epoch AI collects key data on machine learning models from 1950 to the present to analyze historical and contemporary progress in AI. Our database is a valuable resource for policymakers, researchers, and stakeholders to foster responsible AI development and deployment.</p>
+</div>
+
+<div class="section vertical-section" id="explore-our-data">
+  <h2>Explore our data</h2>
+
+  <div class="data-pages">
+    
+      
+      <a href="/data/ai-models" class="data-page-card">
+        <img class="thumbnail" src="/assets/images/datahub/thumbnails/ai-models.png">
+        <h3>AI Models</h3>
+        <p class="description"></p><p>Our public database, the largest of its kind, tracks over 3200 machine learning models from 1950 to today. Explore data and graphs showing the trajectory of AI.</p>
+<p></p>
+        <p class="date">Updated January 20, 2026
+</p>
+      </a>
+    
+      
+      <a href="/benchmarks" class="data-page-card">
+        <img class="thumbnail" src="/assets/images/datahub/thumbnails/benchmarking.png">
+        <h3>AI Benchmarking</h3>
+        <p class="description"></p><p>Track the performance of leading AI models on challenging benchmarks, with insights into compute and accessibility.</p>
+<p></p>
+        <p class="date">Updated January 26, 2026
+</p>
+      </a>
+    
+      
+      <a href="/data/data-centers" class="data-page-card">
+        <img class="thumbnail" src="/assets/images/datahub/thumbnails/fontier-data-centers-banner.png">
+        <h3>Frontier Data Centers</h3>
+        <p class="description"></p><p>Our open database of large AI data centers, using satellite and permit data to track compute, power use, and construction timelines.</p>
+<p></p>
+        <p class="date">Updated January 22, 2026
+</p>
+      </a>
+    
+      
+      <a href="/data/machine-learning-hardware" class="data-page-card">
+        <img class="thumbnail" src="/assets/images/datahub/thumbnails/machine-learning-hardware.png">
+        <h3>Machine Learning Hardware</h3>
+        <p class="description"></p><p>Key data on over 170 AI accelerators, such as GPUs and TPUs, used for developing and deploying ML models in the deep learning era.</p>
+<p></p>
+        <p class="date">Updated January 17, 2026
+</p>
+      </a>
+    
+      
+      <a href="/data/ai-companies" class="data-page-card">
+        <img class="thumbnail" src="/assets/images/datahub/thumbnails/ai-companies.png">
+        <h3>AI Companies</h3>
+        <p class="description"></p><p>Our database of AI company data, with data on revenue, funding, staff, and compute for many of the key players in frontier AI.</p>
+<p></p>
+        <p class="date">Updated January 24, 2026
+</p>
+      </a>
+    
+      
+      <a href="/data/gpu-clusters" class="data-page-card">
+        <img class="thumbnail" src="/assets/images/datahub/thumbnails/tile_supercomputers_overview.png">
+        <h3>GPU Clusters</h3>
+        <p class="description"></p><p>Our database of over 500 GPU clusters and supercomputers tracks large hardware facilities, including those used for AI training and inference.</p>
+<p></p>
+        <p class="date">Updated December 30, 2025
+</p>
+      </a>
+    
+      
+      <a href="/data/ai-chip-sales" class="data-page-card">
+        <img class="thumbnail" src="/assets/images/datahub/thumbnails/ai-chip-sales.png">
+        <h3>AI Chip Sales</h3>
+        <p class="description"></p><p>Our open database of AI Chip sales, using financial reports, company disclosures, and more to estimate compute, power usage, and spending over time for a wide variety of AI chips.</p>
+<p></p>
+        <p class="date">Updated January 23, 2026
+</p>
+      </a>
+    
+      
+      <a href="/data/polling" class="data-page-card">
+        <img class="thumbnail" src="/assets/images/datahub/thumbnails/polling.png">
+        <h3>Polling on AI Usage</h3>
+        <p class="description"></p><p>Tracking adoption and usage patterns, across demographics.</p>
+<p></p>
+        <p class="date">Updated December 19, 2025
+</p>
+      </a>
+    
+  </div>
+</div>
+
+<script>
+  // On iframe height change, set height to match
+  window.addEventListener('message', function(event) {
+    var iframe = document.querySelector('.iframe-banner iframe');
+    if (iframe && event.data.height) {
+      iframe.style.height = `${event.data.height + 2}px`;
+    }
+  });
+</script>
+
+<div class="section horizontal-section" id="use-our-work">
+  <h2>Use our work</h2>
+  <p>Epoch AI’s data is free to use, distribute, and reproduce provided the source and authors are credited under the <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribution license</a>. Citations can be found on the respective pages for each dataset.</p>
+</div>
+
+<div class="section horizontal-section" id="download-our-data">
+  <h2>Download our data</h2>
+  <div class="downloads">
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/ai_models.zip">
+          <h3>AI Models</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated January 20, 2026
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/benchmark_data.zip">
+          <h3>AI Benchmarking</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated January 26, 2026
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/data_centers/data_centers.zip">
+          <h3>Frontier Data Centers</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated January 22, 2026
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/ml_hardware.zip">
+          <h3>Machine Learning Hardware</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated January 17, 2026
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/ai_companies.zip">
+          <h3>AI Companies</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated January 24, 2026
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/gpu_clusters.zip">
+          <h3>GPU Clusters</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated December 30, 2025
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/ai_chip_sales.zip">
+          <h3>AI Chip Sales</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated January 23, 2026
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/polling_on_ai_usage_dec_2025.csv">
+          <h3>Polling on AI Usage</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated December 19, 2025
+</p>
+      </div>
+    
+  </div>
+</div>
+
+<div class="section horizontal-section" id="our-methodology">
+  <h2>Our methodology</h2>
+  <div>
+    <p>We identify and track contemporary and historic advances in AI, collating key details across several areas. This research includes who developed models, when, and for what tasks, how much compute was used for training, how many parameters models have, how much data was used for training, what hardware was used for training, and more.</p>
+  </div>
+</div>
+
+<div class="section horizontal-section" id="our-research">
+  <h2>Our research</h2>
+  <div>
+    <p>Epoch AI is a multidisciplinary research institute investigating the trajectory and impact of artificial intelligence.</p>
+    <p>We publish datasets, data visualizations, research reports, and predictive models to analyze the forces shaping AI development. Our goal is to foster scientific dialogue and bring empirical rigor to predictions about the future of AI.</p>
+    <p><a href="/about">Learn more about our research</a>.</p>
+  </div>
+</div>
+
+<div class="section vertical-section last-section" id="press">
+  <h2>Press &amp; citations</h2>
+  <div class="media-grid grid-cols">
+  
+    <div class="media-item cols-4-4-6-1">
+      <p class="media-header">
+        <span class="logo-container">
+          <img class="logo" src="/assets/images/logos/square/owid-logo.svg" alt="Our World in Data logo">
+        </span>
+        Our World in Data
+      </p>
+      <h6><a href="https://ourworldindata.org/brief-history-of-ai" target="_blank" rel="noopener">The brief history of artificial intelligence</a></h6>
+      <p class="date">December 6, 2022</p>
+    </div>
+  
+    <div class="media-item cols-4-4-6-1">
+      <p class="media-header">
+        <span class="logo-container">
+          <img class="logo" src="/assets/images/logos/square/time-logo.svg" alt="Time logo">
+        </span>
+        Time
+      </p>
+      <h6><a href="https://time.com/6300942/ai-progress-charts/" target="_blank" rel="noopener">4 Charts That Show Why AI Progress Is Unlikely to Slow Down</a></h6>
+      <p class="date">November 6, 2023</p>
+    </div>
+  
+    <div class="media-item cols-4-4-6-1">
+      <p class="media-header">
+        <span class="logo-container">
+          <img class="logo" src="/assets/images/logos/square/google-logo.svg" alt="Google logo">
+        </span>
+        Google
+      </p>
+      <h6><a href="https://blog.google/technology/ai/bard-google-ai-search-updates/" target="_blank" rel="noopener">An important next step on our AI journey</a></h6>
+      <p class="date">February 6, 2023</p>
+    </div>
+  
+    <div class="media-item cols-4-4-6-1">
+      <p class="media-header">
+        <span class="logo-container">
+          <img class="logo" src="/assets/images/logos/square/the-economist-logo.svg" alt="The Economist logo">
+        </span>
+        The Economist
+      </p>
+      <h6><a href="https://www.economist.com/science-and-technology/2023/06/21/the-bigger-is-better-approach-to-ai-is-running-out-of-road" target="_blank" rel="noopener">The bigger-is-better approach to AI is running out of road</a></h6>
+      <p class="date">June 21, 2023</p>
+    </div>
+  
+    <div class="media-item cols-4-4-6-1">
+      <p class="media-header">
+        <span class="logo-container">
+          <img class="logo" src="/assets/images/logos/square/the-new-york-times-logo.svg" alt="The New York Times logo" style="width: 18px">
+        </span>
+        The New York Times
+      </p>
+      <h6><a href="https://www.nytimes.com/2024/12/30/technology/good-tech-awards.html" target="_blank" rel="noopener">The 2024 Good Tech Awards</a></h6>
+      <p class="date">December 30, 2024</p>
+    </div>
+  
+    <div class="media-item cols-4-4-6-1">
+      <p class="media-header">
+        <span class="logo-container">
+          <img class="logo" src="/assets/images/logos/square/fortune-logo.svg" alt="Fortune logo">
+        </span>
+        Fortune
+      </p>
+      <h6><a href="https://fortune.com/2024/04/04/ai-training-costs-how-much-is-too-much-openai-gpt-anthropic-microsoft/" target="_blank" rel="noopener">The cost of training AI could soon become too much to bear</a></h6>
+      <p class="date">April 4, 2024</p>
+    </div>
+  
+  </div>
+</div>
+
+<!-- Collaborate with us banner -->
+<div class="banner grid-cols-12" id="collaborate-with-us" style="--background-url:url(/assets/images/datahub/collaborate-with-us-background.png)">
+  <div class="banner-content cols-6-6-8-1">
+    <h2>Collaborate with us</h2>
+    <p>We’re proud to partner with select stakeholders on projects aligned with our mission.</p>
+    <button class="dark-rounded-button" onclick="window.open('mailto:info@epoch.ai')">Contact us</button>
+  </div>
+</div>
+
+      </div>
+    </div>
+<div id="footer-container">
+
+
+  <div class="footer">
+    <div class="top">
+      <div class="logo-newsletter">
+        <div class="logo-wrapper">
+          <img class="logo" src="/assets/images/epoch-full-white.svg" alt="Epoch AI's logo">
+        </div>
+        <div class="newsletter">
+          <span class="newsletter-text">Sign up for our newsletter to read the latest updates on our research and weekly commentary on AI news and developments.</span>
+          <a class="button banner-button outline-light-medium-button" href="https://epochai.substack.com/subscribe" target="_blank" rel="noopener">Subscribe to our newsletter</a>
+        </div>
+      </div>
+      <div class="map-wrapper">
+        <div class="map">
+          
+            
+              <div class="map-group">
+                <span class="map-header">Publications &amp; Commentary</span>
+                <ul class="map-list">
+                  
+                    <li class="map-list-item"><a href="/blog">Papers &amp; Reports</a></li>
+                  
+                    <li class="map-list-item"><a href="/gradient-updates">Newsletter</a></li>
+                  
+                    <li class="map-list-item"><a href="/epoch-after-hours">Podcast</a></li>
+                  
+                </ul>
+              </div>
+            
+          
+            
+              <div class="map-group">
+                <span class="map-header">Data &amp; Resources</span>
+                <ul class="map-list">
+                  
+                    <li class="map-list-item"><a href="/data">Data on AI</a></li>
+                  
+                    <li class="map-list-item"><a href="/trends">AI Trends &amp; Statistics</a></li>
+                  
+                    <li class="map-list-item"><a href="/data-insights">Data Insights</a></li>
+                  
+                </ul>
+              </div>
+            
+          
+            
+              <div class="map-group">
+                <span class="map-header">Projects</span>
+                <ul class="map-list">
+                  
+                    <li class="map-list-item"><a href="/frontiermath">FrontierMath</a></li>
+                  
+                    <li class="map-list-item"><a href="/gate">GATE Playground</a></li>
+                  
+                    <li class="map-list-item"><a href="/tools/distributed-training">Distributed Training</a></li>
+                  
+                    <li class="map-list-item"><a href="/tools/model-counts">Model Counts</a></li>
+                  
+                </ul>
+              </div>
+            
+          
+            
+              <div class="map-group">
+                <span class="map-header">Company</span>
+                <ul class="map-list">
+                  
+                    <li class="map-list-item"><a href="/about">About Us</a></li>
+                  
+                    <li class="map-list-item"><a href="/team">Our Team</a></li>
+                  
+                    <li class="map-list-item"><a href="/careers">Careers</a></li>
+                  
+                    <li class="map-list-item"><a href="/consultations">Consultations</a></li>
+                  
+                    <li class="map-list-item"><a href="/our-funding">Our Funding</a></li>
+                  
+                    <li class="map-list-item"><a href="/donate">Donate</a></li>
+                  
+                    <li class="map-list-item"><a href="/latest">Latest</a></li>
+                  
+                    <li class="map-list-item"><a href="mailto:info@epoch.ai" target="_blank" rel="noopener">Contact</a></li>
+                  
+                </ul>
+              </div>
+            
+          
+        </div>
+      </div>
+    </div>
+
+    <div class="middle">
+        <div class="social">
+          <a class="social-item" href="https://x.com/EpochAIResearch" target="_blank" rel="noopener">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M4.153 4H11.218L17.5075 12.9955L25.06 4H27.3175L18.37 14.23L28 28H20.935L14.3665 18.607L6.256 28H4L13.5055 17.3755L4.153 4Z" fill="#CCD8D9"></path>
+</svg>
+
+          </a>
+          <a class="social-item" href="https://epochai.substack.com/" target="_blank" rel="noopener">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M26.5 9.406H5.5V12.2425H26.5V9.406ZM5.5 14.812V28L16 22.111L26.5 28V14.812H5.5ZM26.5 4H5.5V6.835H26.5V4Z" fill="#CCD8D9"></path>
+</svg>
+
+          </a>
+          <a class="social-item" href="https://bsky.app/profile/epochai.bsky.social" target="_blank" rel="noopener">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M16 15.1841C14.792 12.8361 11.504 8.4588 8.44663 6.30147C5.51729 4.2348 4.40129 4.5908 3.66929 4.92413C2.82129 5.30413 2.66663 6.6068 2.66663 7.3708C2.66663 8.13747 3.08663 13.6495 3.35996 14.5708C4.26663 17.6108 7.48529 18.6375 10.4533 18.3081C6.10663 18.9521 2.24396 20.5348 7.30663 26.1721C12.8773 31.9388 14.9413 24.9361 16 21.3855C17.0586 24.9361 18.2773 31.6868 24.592 26.1721C29.3333 21.3855 25.8946 18.9521 21.548 18.3081C24.5146 18.6375 27.7346 17.6108 28.64 14.5708C28.9133 13.6508 29.3333 8.13747 29.3333 7.37213C29.3333 6.60547 29.1786 5.30547 28.3306 4.92147C27.5986 4.5908 26.4826 4.23213 23.5533 6.2988C20.496 8.46013 17.2066 12.8375 16 15.1841Z" fill="#CCD8D9"></path>
+</svg>
+
+          </a>
+          <a class="social-item" href="https://github.com/epoch-research" target="_blank" rel="noopener">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M15.9996 2.66724C14.2486 2.66724 12.5148 3.01211 10.8971 3.68218C9.27947 4.35224 7.80962 5.33436 6.5715 6.57248C4.07102 9.07296 2.66626 12.4643 2.66626 16.0006C2.66626 21.8939 6.49293 26.8939 11.7863 28.6672C12.4529 28.7739 12.6663 28.3606 12.6663 28.0006V25.7472C8.97293 26.5472 8.18626 23.9606 8.18626 23.9606C7.57293 22.4139 6.70626 22.0006 6.70626 22.0006C5.49293 21.1739 6.79959 21.2006 6.79959 21.2006C8.13293 21.2939 8.83959 22.5739 8.83959 22.5739C9.99959 24.6006 11.9596 24.0006 12.7196 23.6806C12.8396 22.8139 13.1863 22.2272 13.5596 21.8939C10.5996 21.5606 7.49293 20.4139 7.49293 15.3339C7.49293 13.8539 7.99959 12.6672 8.86626 11.7206C8.73293 11.3872 8.26626 10.0006 8.99959 8.20057C8.99959 8.20057 10.1196 7.84057 12.6663 9.56057C13.7196 9.26723 14.8663 9.12057 15.9996 9.12057C17.1329 9.12057 18.2796 9.26723 19.3329 9.56057C21.8796 7.84057 22.9996 8.20057 22.9996 8.20057C23.7329 10.0006 23.2663 11.3872 23.1329 11.7206C23.9996 12.6672 24.5063 13.8539 24.5063 15.3339C24.5063 20.4272 21.3863 21.5472 18.4129 21.8806C18.8929 22.2939 19.3329 23.1072 19.3329 24.3472V28.0006C19.3329 28.3606 19.5463 28.7872 20.2263 28.6672C25.5196 26.8806 29.3329 21.8939 29.3329 16.0006C29.3329 14.2496 28.9881 12.5158 28.318 10.8981C27.6479 9.28045 26.6658 7.81059 25.4277 6.57248C24.1896 5.33436 22.7197 4.35224 21.102 3.68218C19.4844 3.01211 17.7506 2.66724 15.9996 2.66724Z" fill="#CCD8D9"></path>
+</svg>
+
+          </a>
+          <a class="social-item linkedin-social-item" href="https://www.linkedin.com/company/epochai" target="_blank" rel="noopener">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M25.3336 3.99988C26.0408 3.99988 26.7191 4.28083 27.2192 4.78093C27.7193 5.28102 28.0002 5.9593 28.0002 6.66654V25.3332C28.0002 26.0405 27.7193 26.7187 27.2192 27.2188C26.7191 27.7189 26.0408 27.9999 25.3336 27.9999H6.66691C5.95967 27.9999 5.28139 27.7189 4.78129 27.2188C4.2812 26.7187 4.00024 26.0405 4.00024 25.3332V6.66654C4.00024 5.9593 4.2812 5.28102 4.78129 4.78093C5.28139 4.28083 5.95967 3.99988 6.66691 3.99988H25.3336ZM24.6669 24.6665V17.5999C24.6669 16.4471 24.209 15.3415 23.3938 14.5263C22.5786 13.7112 21.4731 13.2532 20.3202 13.2532C19.1869 13.2532 17.8669 13.9465 17.2269 14.9865V13.5065H13.5069V24.6665H17.2269V18.0932C17.2269 17.0665 18.0536 16.2265 19.0802 16.2265C19.5753 16.2265 20.0501 16.4232 20.4002 16.7733C20.7502 17.1233 20.9469 17.5981 20.9469 18.0932V24.6665H24.6669ZM9.17358 11.4132C9.76766 11.4132 10.3374 11.1772 10.7575 10.7571C11.1776 10.337 11.4136 9.7673 11.4136 9.17321C11.4136 7.93321 10.4136 6.91988 9.17358 6.91988C8.57596 6.91988 8.00281 7.15728 7.58023 7.57986C7.15765 8.00245 6.92024 8.57559 6.92024 9.17321C6.92024 10.4132 7.93358 11.4132 9.17358 11.4132ZM11.0269 24.6665V13.5065H7.33358V24.6665H11.0269Z" fill="#CCD8D9"></path>
+</svg>
+
+          </a>
+          <a class="social-item" href="https://www.youtube.com/@Epoch_AI_Research" target="_blank" rel="noopener">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M31.6533 10.1415C31.6533 10.1415 31.3467 7.94152 30.3867 6.98152C29.1733 5.70152 27.8133 5.70152 27.1867 5.62152C22.72 5.29485 16 5.33485 16 5.33485C16 5.33485 9.30667 5.29485 4.84 5.61485C4.22667 5.69485 2.86667 5.69485 1.65333 6.97485C0.693333 7.93485 0.373333 10.1349 0.373333 10.1349C0.373333 10.1349 0.0533333 12.7282 0 15.3082V18.0082C0.0533333 20.5949 0.373333 23.1749 0.373333 23.1749C0.373333 23.1749 0.693333 25.3749 1.65333 26.3482C2.86667 27.6149 4.45333 27.5749 5.17333 27.7082C7.68 27.9482 15.72 28.0015 16 28.0015C16 28.0015 22.7333 28.0149 27.2 27.6949C27.8133 27.6149 29.1733 27.6149 30.3867 26.3349C31.3467 25.3749 31.6667 23.1749 31.6667 23.1749C31.6667 23.1749 31.9867 20.5882 32 18.0082V15.3082C31.9733 12.7282 31.6533 10.1415 31.6533 10.1415ZM12.76 21.3349V11.9882L21.3333 16.8415L12.76 21.3349Z" fill="#CCD8D9"></path>
+</svg>
+
+          </a>
+        </div>
+    </div>
+
+    <div class="bottom">
+      <span class="copyright">© 2026 Epoch AI</span>
+      <div style="display: flex; gap: 1em">
+        <a href="/privacy">Privacy Notice</a>
+        <a href="/cookies">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script>
+    "use strict";
+
+    for (let container of document.querySelectorAll('.auto-fold')) {
+      makeFoldable(container);
+    }
+
+    if (location.hash) {
+      followInternalLink(location.hash);
+    }
+</script>
+
+<script>
+  if (tippy) {
+    tippy('[data-tippy-content]', {
+      theme: 'epoch-default',
+      allowHTML: true,
+      zIndex: 999999,
+    });
+  }
+</script>
+
+      <link rel="stylesheet" href="/assets/css/cookie-consent.css">
+<div id="cookie-notice" style="display: block;">
+    <div class="cookie-notice-content">
+        <h4>We value your privacy</h4>
+        <span>Our website uses cookies to enhance your browsing experience and analyze site traffic. By clicking ‘Accept All,’
+        you consent to our use of cookies as described in our <a href="/privacy">Privacy Policy</a> and <a href="/cookies">Cookie Policy</a>.
+        If you wish to withdraw your consent, you can contact us at <a href="mailto:ops@epoch.ai" target="_blank" rel="noopener">ops@epoch.ai</a>.</span>
+    </div>
+    <div class="cookie-notice-btns">
+        <button id="cookie-notice-decline" class="cookie-consent-btn cookie-consent-btn-secondary">Reject all</button>
+        <button id="cookie-notice-accept" class="cookie-consent-btn cookie-consent-btn-primary">Accept all</button>
+    </div>
+</div>
+
+    
+
+    
+      <link rel="stylesheet" href="/assets/components/role-survey/role-survey.css">
+<div id="role-survey" class="hidden hidden-on-mobile">
+  <div class="header">
+    <img class="logo" src="/assets/images/epoch-full-standard.svg" alt="Epoch AI's logo">
+    <epoch-icon name="close" class="survey-modal-close modal-close-button"></epoch-icon>
+  </div>
+
+  <div class="body-top">
+    <p class="headline-s" style="color: var(--Gray-900)">Help us make our website better!</p>
+    <p class="body-l" style="color: var(--Gray-700)">Please tell us about you.</p>
+  </div>
+
+  <div class="select-container">
+    <label for="role-survey-select" class="body-l">I am a:</label>
+    <epoch-select id="role-survey-select" class="body-l" placeholder="Please choose one">
+        <option value="government-representative">Government Representative</option>
+        <option value="policy-advisor">Policy Advisor</option>
+        <option value="software-engineer">Software Engineer</option>
+        <option value="ml-ai-engineer">ML/AI Engineer</option>
+        <option value="ai-researcher">AI Researcher</option>
+        <option value="data-scientist">Data Scientist</option>
+        <option value="journalist">Journalist</option>
+        <option value="student">Student</option>
+        <option value="entrepreneur">Entrepreneur</option>
+        <option value="ai-enthusiast">AI Enthusiast</option>
+        <option value="other">Other</option>
+      </epoch-select>
+  </div>
+
+  <div class="button-container">
+    <button id="survey-decline" class="button secondary-button">No thanks</button>
+    <button id="survey-submit" class="button primary-button" disabled="">Submit</button>
+  </div>
+</div>
+
+<script src="/assets/components/role-survey/role-survey.js"></script>
+
+    
+
+    <link rel="stylesheet" href="/assets/components/feedback-form/feedback-form.css">
+    <button id="feedback-form-button" class="button primary-button">
+  <epoch-icon name="speechBubbles" color="white"></epoch-icon> Feedback
+</button>
+
+<epoch-modal id="feedback-form-modal">
+  <div>
+    <div class="feedback-form-tab">
+      <div class="modal-header headline-xs">Leave feedback</div>
+
+      <div class="modal-body">
+        <p class="body-m">Have a question? Noticed something wrong? Let us know.</p>
+        <div class="feedback-form">
+          <div class="feedback-input">
+            <epoch-text-input id="feedback-form-textarea" class="feedback-input textarea" placeholder="" label="Message" type="textarea" resize="none" required="" trigger-validation-on-blur="false" show-error-icon="false">
+            </epoch-text-input>
+            <div class="feedback-input-error">Please enter your feedback</div>
+          </div>
+          <p class="body-m">If you would like a reply, please include your name and email address. Please note that while we review every message, we cannot guarantee a personal response to all inquiries.</p>
+          <epoch-text-input id="feedback-form-name" class="feedback-input" placeholder="" label="Name" show-error-icon="false"></epoch-text-input>
+          <epoch-text-input id="feedback-form-email" class="feedback-input" placeholder="" type="email" name="email" label="Email address" show-error-icon="false"></epoch-text-input>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button class="button primary-button cancel">Cancel</button>
+        <button class="button primary-button submit">Submit</button>
+      </div>
+    </div>
+
+    <div class="thank-you-tab">
+      <div class="modal-header headline-xs">Thank you for your feedback!</div>
+      <div class="modal-body">
+        <p class="body-m">Your comment will be reviewed. We may not be able to respond to every submission.</p>
+      </div>
+      <div class="modal-footer">
+        <button class="button primary-button close">Close</button>
+      </div>
+    </div>
+
+    <div class="feedback-error-tab">
+      <div class="modal-body">
+        <p class="body-m">There’s been an error in submitting your feedback. Please try again later.</p>
+      </div>
+      <div class="modal-footer">
+        <button class="button primary-button back">Back</button>
+      </div>
+    </div>
+  </div>
+
+</epoch-modal>
+
+    <script src="/assets/components/feedback-form/feedback-form.js"></script>
+  
+
+  <script>
+    // Show page only after it has loaded
+    document.addEventListener("DOMContentLoaded", () => {
+      async function waitForFontReady() {
+        let searchOverlay = document.querySelector("#search-overlay");
+        let ready = await document.fonts.ready;
+        if (!searchOverlay.dataset.loaded) {
+          searchOverlay.addEventListener("load", () => {
+            document.body.style.opacity = 1;
+          });
+        } else {
+          document.body.style.opacity = 1;
+        }
+      }
+
+      waitForFontReady();
+    });
+
+    // Jump to anchor on page load (it's not working by default)
+    document.addEventListener("DOMContentLoaded", () => {
+      let hash = window.location.hash;
+      if (hash) {
+        let element = document.getElementById(hash.slice(1));
+        if (element) {
+          setTimeout(() => {
+            freezeNavBar();
+            element.scrollIntoView();
+            unfreezeNavBarOnScrollStop();
+          }, 200);
+        }
+      }
+    });
+  </script>
+
+</body><grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration></html>

@@ -1,0 +1,5 @@
+parser.py - ZIP extraction:
+Unzip ai_models.zip → output/timestamp/aimodels-mlhardware/
+Unzip ml_hardware.zip → output/timestamp/aimodels-mlhardware/
+Unzip benchmark_data.zip → output/timestamp/benchmark/
+Copy all the folders(aimodels-mlhardware and benchmark) to output/latest/     alway holding the latest files 

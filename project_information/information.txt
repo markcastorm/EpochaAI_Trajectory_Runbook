@@ -1,0 +1,196 @@
+i believe its a new dawn new begining its a new run book  howp you have gon through the previous code see how good it its and its architecture 
+(C:\Users\Mark Castro\Documents\CHEF_NOVARTIS) analyze the scripts weel we go na use the architecture  for this runbook we are gona have a master xls too like the mndmr project 
+
+now weare getting started on a new runnbook(D:\Projects\SIMBA-RUNBOOKS\EpochaAI_Trajectory_Runbook\project_information\EpochaAI_Trajectory_Runbook.docx) 
+this new runbok is gonna be different abit  is about downloading data and organizing it arcordingly 
+lets get started  the scrapper.py will do the downloads ]
+
+first we  will navigate to this site 
+(https://epoch.ai/data/) when the sitel loads it looks like this (D:\Projects\SIMBA-RUNBOOKS\EpochaAI_Trajectory_Runbook\project_information\sample.txt)
+ i geus the first part is to handle the cookie modal(D:\Projects\SIMBA-RUNBOOKS\EpochaAI_Trajectory_Runbook\project_information\image2.png)
+  (<div id="cookie-notice" style="display: block;">
+    <div class="cookie-notice-content">
+        <h4>We value your privacy</h4>
+        <span>Our website uses cookies to enhance your browsing experience and analyze site traffic. By clicking ‘Accept All,’
+        you consent to our use of cookies as described in our <a href="/privacy">Privacy Policy</a> and <a href="/cookies">Cookie Policy</a>.
+        If you wish to withdraw your consent, you can contact us at <a href="mailto:ops@epoch.ai" target="_blank" rel="noopener">ops@epoch.ai</a>.</span>
+    </div>
+    <div class="cookie-notice-btns">
+        <button id="cookie-notice-decline" class="cookie-consent-btn cookie-consent-btn-secondary">Reject all</button>
+        <button id="cookie-notice-accept" class="cookie-consent-btn cookie-consent-btn-primary">Accept all</button>
+    </div>
+</div>)
+ we are suppose to clik the accept button (<button id="cookie-notice-accept" class="cookie-consent-btn cookie-consent-btn-primary">Accept all</button>)
+  after that we scroll down to this section (<div class="section horizontal-section" id="download-our-data">
+  <h2>Download our data</h2>
+  <div class="downloads">
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/ai_models.zip">
+          <h3>AI Models</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated January 20, 2026
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/benchmark_data.zip">
+          <h3>AI Benchmarking</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated January 26, 2026
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/data_centers/data_centers.zip">
+          <h3>Frontier Data Centers</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated January 22, 2026
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/ml_hardware.zip">
+          <h3>Machine Learning Hardware</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated January 17, 2026
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/ai_companies.zip">
+          <h3>AI Companies</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated January 24, 2026
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/gpu_clusters.zip">
+          <h3>GPU Clusters</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated December 30, 2025
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/ai_chip_sales.zip">
+          <h3>AI Chip Sales</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated January 23, 2026
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/polling_on_ai_usage_dec_2025.csv">
+          <h3>Polling on AI Usage</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated December 19, 2025
+</p>
+      </div>
+    
+  </div>
+</div>)  you can see we have various data (<div class="downloads">
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/ai_models.zip">
+          <h3>AI Models</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated January 20, 2026
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/benchmark_data.zip">
+          <h3>AI Benchmarking</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated January 26, 2026
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/data_centers/data_centers.zip">
+          <h3>Frontier Data Centers</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated January 22, 2026
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/ml_hardware.zip">
+          <h3>Machine Learning Hardware</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated January 17, 2026
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/ai_companies.zip">
+          <h3>AI Companies</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated January 24, 2026
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/gpu_clusters.zip">
+          <h3>GPU Clusters</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated December 30, 2025
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/ai_chip_sales.zip">
+          <h3>AI Chip Sales</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated January 23, 2026
+</p>
+      </div>
+    
+      
+      <div class="download-item">
+        <a class="download-item-top" href="/data/polling_on_ai_usage_dec_2025.csv">
+          <h3>Polling on AI Usage</h3>
+          <img src="/assets/images/icons/download-dark.svg">
+        </a>
+        <p>ZIP, Updated December 19, 2025
+</p>
+      </div>
+    
+  </div>)so we are downloading three datas  (AI Models, AI Benchmarking,Machine Learning Hardware) WE CLICK THE LINKS ONE BY ONE    WICH THRIGER THE DOWNLOAD of these files (zipfiles )
+wich will be saved in the download folder with timestamped subfolders for every rin so ill get 3 zipfiles right 
+
+now the parser will unzip the folders   the zipfiles for (Machine Learning Hardware,AI Models) will go to the same output folder  then the (AI Benchmarking) files will go to a Bench marck folder  in the output folder     it all about organizing the downloaded data  the output folder will have timestamped folder for every run  and a latest subfolder holding the lates files   yoou get the gist right 
+here are a sample of the downliaded zip files(D:\Projects\SIMBA-RUNBOOKS\EpochaAI_Trajectory_Runbook\project_information\ai_models.zip(D:\Projects\SIMBA-RUNBOOKS\EpochaAI_Trajectory_Runbook\project_information\benchmark_data.zip(D:\Projects\SIMBA-RUNBOOKS\EpochaAI_Trajectory_Runbook\project_information\ml_hardware.zip)))
+analyze them then lets get coding this runbooks is about downloading and just organizing the filed in the zipfile without touch the data inside the files 
