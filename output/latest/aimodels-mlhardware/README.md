@@ -8,11 +8,11 @@ Epoch AI, ‘Data on AI Models’. Published online at epoch.ai. Retrieved from 
 
 ### BibTeX Citation
 ```
-@misc{EpochAIModels2025},
-  title = {Data on AI Models},
+@misc{EpochAIModels2025,
+  title = {{Data on AI Models}},
   author = {{Epoch AI}},
-  year = {2025},
-  month = {07},
+  year = {2026},
+  month = {05},
   url = {https://epoch.ai/data/ai-models}
 }
 ```

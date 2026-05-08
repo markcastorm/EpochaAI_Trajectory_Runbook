@@ -3,16 +3,16 @@ Epoch AI's data is free to use, distribute, and reproduce provided the source an
 
 ### Citation
 ```
-Epoch AI, ‘Data on AI Benchmarking’. Published online at epoch.ai. Retrieved from ‘https://epoch.ai/benchmarks’ [online resource].
+Epoch AI, ‘AI Benchmarking Hub’. Published online at epoch.ai. Retrieved from ‘https://epoch.ai/benchmarks’ [online resource].
 ```
 
 ### BibTeX Citation
 ```
-@misc{EpochLLMBenchmarkingHub2024},
-  title = {Data on AI Benchmarking},
+@misc{EpochLLMBenchmarkingHub2024,
+  title = {{AI Benchmarking Hub}},
   author = {{Epoch AI}},
-  year = {2024},
-  month = {11},
+  year = {2026},
+  month = {05},
   url = {https://epoch.ai/benchmarks}
 }
 ```

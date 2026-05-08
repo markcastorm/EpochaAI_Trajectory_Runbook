@@ -7,11 +7,11 @@ Also, 7B model was trained on 184320 GPU-hours
 
 312 trillion * 184320 GPU-hours * 3600 sec/hour * 0.3 [utilization] = 6.21e22 FLOP",,0,Gemma: Open Models Based on Gemini Research and Technology,http://arxiv.org/abs/2403.08295,,rec1xnVLr7TTueuek
 Llama-2-13b,0.805,2023-07-18,Meta AI,United States of America,1.6e+23,13 billion parameters * 2 trillion tokens * 6 FLOP / token / parameter = 1.6e23 FLOP,,0,Gemma: Open Models Based on Gemini Research and Technology,http://arxiv.org/abs/2403.08295,,recIN14fg5Z6cb0Dy
-Mistral-7B-Instruct-v0.2,0.822,,Mistral AI,France,,,Mistral 7B,0,Gemma: Open Models Based on Gemini Research and Technology,http://arxiv.org/abs/2403.08295,,recwGYCRlmPQfK60l
-gemma-2b,0.773,2024-02-21,Google DeepMind,"United States of America,United Kingdom of Great Britain and Northern Ireland",4.5115822e+22,"6ND = 6*2506434560.00 parameters * 3*10^12 training tokens = 4.5115822e+22
+Mistral-7B-Instruct-v0.2,0.822,2023-12-11,Mistral AI,France,,,Mistral 7B,0,Gemma: Open Models Based on Gemini Research and Technology,http://arxiv.org/abs/2403.08295,,recwGYCRlmPQfK60l
+gemma-2b,0.773,2024-02-21,Google DeepMind,United States of America,4.5115822e+22,"6ND = 6*2506434560.00 parameters * 3*10^12 training tokens = 4.5115822e+22
 
 (assuming 1 epoch)",,0,Gemma: Open Models Based on Gemini Research and Technology,http://arxiv.org/abs/2403.08295,,recJxRvElA0WHGRBp
-gemma-7b,0.812,2024-02-21,Google DeepMind,"United States of America,United Kingdom of Great Britain and Northern Ireland",3.07e+23,"6ND aproximation 6*8.54B*6T = 3.07e23
+gemma-7b,0.812,2024-02-21,Google DeepMind,United States of America,3.07e+23,"6ND aproximation 6*8.54B*6T = 3.07e23
 ""Gemma 2B and 7B are trained on 2T and 6T tokens respectively of primarily-English data from web documents, mathematics, and code.""
 
 As confirmation: ""We estimate the carbon emissions from pretraining the Gemma models to be ∼ 131 𝑡𝐶𝑂2𝑒𝑞. ""
@@ -137,10 +137,10 @@ Hardware:
 Geometric mean: sqrt(7.2e23 * 2.08e24) = 1.224e24
 
 Note that Llama 3-8B also said it used 15T tokens, but only 1.3M H100 hours. This suggests 3.1 might have used a bit more than 15T tokens.",Llama-3.1-In 8B,5,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,,recMRkMxBSeChUEeH
-gemma-2-9b,0.837,,Google DeepMind,"United States of America,United Kingdom of Great Britain and Northern Ireland",4.32e+23,"""For the 9B model, we train on an 8x16x32 configuration of TPUv4, totaling 4096 chips""
+gemma-2-9b,0.837,,Google DeepMind,United States of America,4.32e+23,"""For the 9B model, we train on an 8x16x32 configuration of TPUv4, totaling 4096 chips""
 
 6ND = 6 FLOP / token / parameter * 9000000000 parameters * 8000000000000 tokens = 4.32e+23 FLOP",Gemma-2 9B,5,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,,recwF8TNC8B3AT1J3
-gemini-1.5-flash-002,0.875,2024-09-24,Google DeepMind,"United States of America,United Kingdom of Great Britain and Northern Ireland",,"""Gemini 1.5 Flash is a dense Transformer based model that is online distilled [...] from Gemini 1.5 Pro.""",Gemini-1.5 Flash,5,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,,recgEUyXX8JGSCqol
+gemini-1.5-flash-002,0.875,2024-09-24,Google DeepMind,United States of America,,"""Gemini 1.5 Flash is a dense Transformer based model that is online distilled [...] from Gemini 1.5 Pro.""",Gemini-1.5 Flash,5,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,,recgEUyXX8JGSCqol
 gpt-4o-mini-2024-07-18,0.887,2024-07-18,OpenAI,United States of America,,"Training compute estimated to be 7.36001e+24 from benchmark scores. https://colab.research.google.com/drive/1r3pUMhB7Kh0Gls9eG-v_XefWrye9fVQR?usp=sharing
 
 90% CI [3.23e+24, 2.05e+25]",GPT-4o-mini,5,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,,recGz1DuA5ylHICeB
@@ -192,18 +192,9 @@ Qwen2.5-72B,0.826,2024-09-19,Alibaba,China,7.8e+24,"Training dataset size was 18
 Llama-3.1-405B,0.859,2024-07-23,Meta AI,United States of America,3.8e+25,"Stated in paper.
 
 Also, 6 * 405B * 15.6T training tokens = 3.8e25",LLaMA-3.1 405B Base,0,DeepSeek-V3 Technical Report,http://arxiv.org/abs/2412.19437,,recuGgadfFBqsMZOZ
-DeepSeek-V3-Base,0.847,2024-12-26,DeepSeek,China,3.4078e+24,"""At an economical cost of only 2.664M H800 GPU hours, we complete the pre-training of DeepSeek-V3 on 14.8T tokens, producing the currently strongest open-source base model. The subsequent training stages after pre-training require only 0.1M GPU hours.""
+DeepSeek-V3-Base,0.847,2024-12-26,DeepSeek,China,3.3e+24,"6 × 37B × 14.8T = 3.29e24 pretraining FLOPs, 1e22 posttrainining FLOPs - see doc below
 
-6 * 37B (active params) * 14.8T = 3.2856e24 for pretraining.
-
-We know they trained in FP8. H800s get 1.513e15 FLOP/s in FP8:
-2.688M * 3600 * 1.513e15 * MFU = 3.2856e24
-
-Suggests a MFU of 0.2244 in pre-training. If we assume MFU was the same in post-training, that adds an additional:
-
-0.1M * 3600 * 1.513e15 * 0.2244 = 1.222e23 FLOP from post-training
-
-Total: 3.2856e24 + 1.222e23 = 3.4078e24 FLOP",DeepSeek-V3 Base,0,DeepSeek-V3 Technical Report,http://arxiv.org/abs/2412.19437,,recrLJI80qifq9QOn
+https://docs.google.com/document/d/1C4zBvHh4UNnzaorwQSdG61zQJsBV9X3i3A70NeelxHY/edit?usp=sharing",DeepSeek-V3 Base,0,DeepSeek-V3 Technical Report,http://arxiv.org/abs/2412.19437,,recrLJI80qifq9QOn
 Gopher (280B),0.818,2021-12-08,DeepMind,United Kingdom of Great Britain and Northern Ireland,6.31e+23,"Table A26
 6.31E+08 Train PFLOPs",Gopher,0,"Scaling Language Models: Methods, Analysis & Insights from Training Gopher",http://arxiv.org/abs/2112.11446,,recMGhvVkVNFWIxCR
 mpt-7b,0.806,2023-05-05,MosaicML,United States of America,4.2000000000000004e+22,"""As shown in Table 3, nearly all of the training budget was spent on the base MPT-7B model, which took ~9.5 days to train on 440xA100-40GB GPUs, and cost ~$200k.""",MPT 7B,,Llama 2: Open Foundation and Fine-Tuned Chat Models,http://arxiv.org/abs/2307.09288,,recSmuagktvqatZ8Z
@@ -311,7 +302,7 @@ Qwen-14B,0.799,2023-09-28,Alibaba,China,2.5e+23,"3T tokens per Table 1
 
 14B*3T*6 = 2.5e23",QWEN 14B,,Nemotron-4 15B Technical Report,http://arxiv.org/abs/2402.16819,,recBuu3qDHZsvO1PL
 Mistral-7B-v0.1,0.83,2023-09-27,Mistral AI,France,,,Mistral 7B,,Nemotron-4 15B Technical Report,http://arxiv.org/abs/2402.16819,,recuKX9gOnTp5HRYM
-gemma-7b,0.812,2024-02-21,Google DeepMind,"United States of America,United Kingdom of Great Britain and Northern Ireland",3.07e+23,"6ND aproximation 6*8.54B*6T = 3.07e23
+gemma-7b,0.812,2024-02-21,Google DeepMind,United States of America,3.07e+23,"6ND aproximation 6*8.54B*6T = 3.07e23
 ""Gemma 2B and 7B are trained on 2T and 6T tokens respectively of primarily-English data from web documents, mathematics, and code.""
 
 As confirmation: ""We estimate the carbon emissions from pretraining the Gemma models to be ∼ 131 𝑡𝐶𝑂2𝑒𝑞. ""

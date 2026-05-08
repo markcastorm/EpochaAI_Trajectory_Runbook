@@ -8,11 +8,11 @@ Epoch AI, ‘Data on Machine Learning Hardware’. Published online at epoch.ai.
 
 ### BibTeX Citation
 ```
-@misc{EpochMachineLearningHardware2024},
-  title = {Data on Machine Learning Hardware},
+@misc{EpochMachineLearningHardware2024,
+  title = {{Data on Machine Learning Hardware}},
   author = {{Epoch AI}},
-  year = {2024},
-  month = {10},
+  year = {2026},
+  month = {05},
   url = {https://epoch.ai/data/machine-learning-hardware}
 }
 ```

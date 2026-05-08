@@ -1,0 +1,17 @@
+2026-05-08 09:01:57 - root - INFO - ============================================================
+2026-05-08 09:01:57 - root - INFO - Logging initialized
+2026-05-08 09:01:57 - root - INFO - Log file: ./logs\20260508_090156\epochai_trajectory_20260508_090156.log
+2026-05-08 09:01:57 - root - INFO - Log level: DEBUG
+2026-05-08 09:01:57 - root - INFO - Run timestamp: 20260508_090156
+2026-05-08 09:01:57 - root - INFO - ============================================================
+2026-05-08 09:02:02 - scraper - INFO - Chrome driver initialized
+2026-05-08 09:02:02 - scraper - INFO - Download directory: C:\Users\Mark Castro\Documents\Epoch\EpochaAI_Trajectory_Runbook\downloads\20260508_090156
+2026-05-08 09:02:02 - scraper - INFO - Navigating to https://epoch.ai/data/
+2026-05-08 09:02:07 - scraper - INFO - Page loaded successfully
+2026-05-08 09:02:07 - scraper - INFO - Handling cookie consent...
+2026-05-08 09:02:27 - scraper - WARNING - Cookie consent dialog not found (may have been accepted previously)
+2026-05-08 09:02:27 - scraper - INFO - Scrolling to download section...
+2026-05-08 09:02:27 - scraper - ERROR - Download section not found
+2026-05-08 09:02:27 - scraper - ERROR - Failed to scroll to download section
+2026-05-08 09:02:30 - scraper - INFO - Browser closed
+2026-05-08 09:02:30 - __main__ - ERROR - No files were downloaded

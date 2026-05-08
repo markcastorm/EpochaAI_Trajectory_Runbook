@@ -6,10 +6,10 @@ Qwen-7B,0.45,2023-09-28,Alibaba,China,1.01e+23,"2.4T tokens per Table 1
 Qwen-14B,0.534,2023-09-28,Alibaba,China,2.5e+23,"3T tokens per Table 1
 
 14B*3T*6 = 2.5e23",Qwen 14B,3,,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,recv5qI392enMRudT
-gemma-2b,0.352,2024-02-21,Google DeepMind,"United States of America,United Kingdom of Great Britain and Northern Ireland",4.5115822e+22,"6ND = 6*2506434560.00 parameters * 3*10^12 training tokens = 4.5115822e+22
+gemma-2b,0.352,2024-02-21,Google DeepMind,United States of America,4.5115822e+22,"6ND = 6*2506434560.00 parameters * 3*10^12 training tokens = 4.5115822e+22
 
 (assuming 1 epoch)",Gemma 2B,,Couldn't find shot count,Gemma: Open Models Based on Gemini Research and Technology,https://arxiv.org/pdf/2403.08295,rec6WR9YbYjnhvHbQ
-gemma-7b,0.551,2024-02-21,Google DeepMind,"United States of America,United Kingdom of Great Britain and Northern Ireland",3.07e+23,"6ND aproximation 6*8.54B*6T = 3.07e23
+gemma-7b,0.551,2024-02-21,Google DeepMind,United States of America,3.07e+23,"6ND aproximation 6*8.54B*6T = 3.07e23
 ""Gemma 2B and 7B are trained on 2T and 6T tokens respectively of primarily-English data from web documents, mathematics, and code.""
 
 As confirmation: ""We estimate the carbon emissions from pretraining the Gemma models to be ∼ 131 𝑡𝐶𝑂2𝑒𝑞. ""
@@ -38,18 +38,9 @@ Qwen2.5-72B,0.798,2024-09-19,Alibaba,China,7.8e+24,"Training dataset size was 18
 Llama-3.1-405B,0.829,2024-07-23,Meta AI,United States of America,3.8e+25,"Stated in paper.
 
 Also, 6 * 405B * 15.6T training tokens = 3.8e25",LLaMA-3.1 405B Base,3,,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,rechp4lRfnnkUlMX9
-DeepSeek-V3,0.829,2024-12-26,DeepSeek,China,3.4078e+24,"""At an economical cost of only 2.664M H800 GPU hours, we complete the pre-training of DeepSeek-V3 on 14.8T tokens, producing the currently strongest open-source base model. The subsequent training stages after pre-training require only 0.1M GPU hours.""
+DeepSeek-V3,0.829,2024-12-26,DeepSeek,China,3.3e+24,"6 × 37B × 14.8T = 3.29e24 pretraining FLOPs, 1e22 posttrainining FLOPs - see doc below
 
-6 * 37B (active params) * 14.8T = 3.2856e24 for pretraining.
-
-We know they trained in FP8. H800s get 1.513e15 FLOP/s in FP8:
-2.688M * 3600 * 1.513e15 * MFU = 3.2856e24
-
-Suggests a MFU of 0.2244 in pre-training. If we assume MFU was the same in post-training, that adds an additional:
-
-0.1M * 3600 * 1.513e15 * 0.2244 = 1.222e23 FLOP from post-training
-
-Total: 3.2856e24 + 1.222e23 = 3.4078e24 FLOP",DeepSeek-V3 Base,3,,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,recyTTQiA1OzvdQei
+https://docs.google.com/document/d/1C4zBvHh4UNnzaorwQSdG61zQJsBV9X3i3A70NeelxHY/edit?usp=sharing",DeepSeek-V3 Base,3,,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,recyTTQiA1OzvdQei
 Yi-6B,0.428,2023-11-02,01.AI,China,1.26e+23,6*7*10^9*3*10^12 = 1.26e+23,Yi 6B,3,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,recrxjTojfWuyFdm1
 Yi-34B,0.543,2023-11-02,01.AI,China,6.1e+23,"""The dataset we use contains Chinese & English only. We used approximately 3T tokens"" sounds like this means it was trained on 3T tokens, not necessarily that the dataset contains 3T tokens?
 
@@ -66,7 +57,7 @@ Qwen-14B,0.534,2023-09-28,Alibaba,China,2.5e+23,"3T tokens per Table 1
 
 14B*3T*6 = 2.5e23",QWEN 14B,3,,Nemotron-4 15B Technical Report,http://arxiv.org/abs/2402.16819,recKyeOiSeuHe7mjt
 Mistral-7B-v0.1,0.395,2023-09-27,Mistral AI,France,,,Mistral 7B,3,,Nemotron-4 15B Technical Report,http://arxiv.org/abs/2402.16819,recAbnFHkWY8M8u4C
-gemma-7b,0.551,2024-02-21,Google DeepMind,"United States of America,United Kingdom of Great Britain and Northern Ireland",3.07e+23,"6ND aproximation 6*8.54B*6T = 3.07e23
+gemma-7b,0.551,2024-02-21,Google DeepMind,United States of America,3.07e+23,"6ND aproximation 6*8.54B*6T = 3.07e23
 ""Gemma 2B and 7B are trained on 2T and 6T tokens respectively of primarily-English data from web documents, mathematics, and code.""
 
 As confirmation: ""We estimate the carbon emissions from pretraining the Gemma models to be ∼ 131 𝑡𝐶𝑂2𝑒𝑞. ""
@@ -224,18 +215,9 @@ Qwen2.5-72B,0.798,2024-09-19,Alibaba,China,7.8e+24,"Training dataset size was 18
 Llama-3.1-405B,0.829,2024-07-23,Meta AI,United States of America,3.8e+25,"Stated in paper.
 
 Also, 6 * 405B * 15.6T training tokens = 3.8e25",LLaMA-3.1 405B Base    ,3,,DeepSeek-V3 Technical Report,http://arxiv.org/abs/2412.19437,recBt36OsYvimRxTu
-DeepSeek-V3,0.875,2024-12-26,DeepSeek,China,3.4078e+24,"""At an economical cost of only 2.664M H800 GPU hours, we complete the pre-training of DeepSeek-V3 on 14.8T tokens, producing the currently strongest open-source base model. The subsequent training stages after pre-training require only 0.1M GPU hours.""
+DeepSeek-V3,0.875,2024-12-26,DeepSeek,China,3.3e+24,"6 × 37B × 14.8T = 3.29e24 pretraining FLOPs, 1e22 posttrainining FLOPs - see doc below
 
-6 * 37B (active params) * 14.8T = 3.2856e24 for pretraining.
-
-We know they trained in FP8. H800s get 1.513e15 FLOP/s in FP8:
-2.688M * 3600 * 1.513e15 * MFU = 3.2856e24
-
-Suggests a MFU of 0.2244 in pre-training. If we assume MFU was the same in post-training, that adds an additional:
-
-0.1M * 3600 * 1.513e15 * 0.2244 = 1.222e23 FLOP from post-training
-
-Total: 3.2856e24 + 1.222e23 = 3.4078e24 FLOP",DeepSeek-V3 Base       ,3,,DeepSeek-V3 Technical Report,http://arxiv.org/abs/2412.19437,rechnyAjkN3CHnI5g
+https://docs.google.com/document/d/1C4zBvHh4UNnzaorwQSdG61zQJsBV9X3i3A70NeelxHY/edit?usp=sharing",DeepSeek-V3 Base       ,3,,DeepSeek-V3 Technical Report,http://arxiv.org/abs/2412.19437,rechnyAjkN3CHnI5g
 Llama-2-13b-chat,0.329,2023-07-18,Meta AI,United States of America,1.6e+23,13 billion parameters * 2 trillion tokens * 6 FLOP / token / parameter = 1.6e23 FLOP,LLaMA2-Chat 13B,0,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,recYo1J8Qmz0VOJEw
 Llama-2-70b-chat,0.424,2023-07-18,Meta AI,United States of America,8.1e+23,"""Pretraining utilized a cumulative 3.3M GPU hours of computation on hardware of type A100-80GB"" of which 1720320 GPU hours were used to train the 70B model.
 
@@ -269,3 +251,5 @@ Yi-34B-Chat,0.717,2023-11-22,01.AI,China,6.1e+23,"""The dataset we use contains 
 
 If so, 34b * 3T * 6 = 6.1e23",Yi-Chat 34B,3,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,recRvnph65VrLPHGb
 INTELLECT-1-Instruct,0.3485,2024-11-29,"Prime Intellect,Hugging Face,Arcee AI",United States of America,6.000001e+22,10B parameters trained on 1T tokens: 6 * 10B * 1T = 6e22,INTELLECT-1-Instruct,,,INTELLECT-1 Technical Report,https://arxiv.org/abs/2412.01152,rec4Pqqt0Y9MQ1HfR
+gemini-1.5-pro-001-feb24,0.84,2024-02-15,Google DeepMind,United States of America,,Training compute imputed to be 1.58e25 FLOP from benchmark scores. https://colab.research.google.com/drive/1r3pUMhB7Kh0Gls9eG-v_XefWrye9fVQR?usp=sharing,Gemini 1.5 Pro (Feb 2024),3,,Gemini 1.5 report,https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf,recIJaCyW2MtzGFlO
+gemini-1.5-pro-001,0.892,2024-05-14,Google DeepMind,United States of America,,Training compute imputed to be 1.58e25 FLOP from benchmark scores. https://colab.research.google.com/drive/1r3pUMhB7Kh0Gls9eG-v_XefWrye9fVQR?usp=sharing,Gemini 1.5 Pro (May 2024),3,,Gemini 1.5 report,https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf,recftOkRLxL5JX8iB

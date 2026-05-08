@@ -1,0 +1,119 @@
+2026-05-08 09:29:08 - root - INFO - ============================================================
+2026-05-08 09:29:08 - root - INFO - Logging initialized
+2026-05-08 09:29:08 - root - INFO - Log file: ./logs\20260508_092907\epochai_trajectory_20260508_092907.log
+2026-05-08 09:29:08 - root - INFO - Log level: DEBUG
+2026-05-08 09:29:08 - root - INFO - Run timestamp: 20260508_092907
+2026-05-08 09:29:08 - root - INFO - ============================================================
+2026-05-08 09:29:10 - scraper - INFO - Chrome driver initialized
+2026-05-08 09:29:10 - scraper - INFO - Download directory: C:\Users\Mark Castro\Documents\Epoch\EpochaAI_Trajectory_Runbook\downloads\20260508_092907
+2026-05-08 09:29:10 - scraper - INFO - Navigating to https://epoch.ai/data/
+2026-05-08 09:29:16 - scraper - INFO - Page loaded successfully
+2026-05-08 09:29:16 - scraper - INFO - Handling cookie consent...
+2026-05-08 09:29:16 - scraper - DEBUG - Cookie popup found with selector set 0
+2026-05-08 09:29:18 - scraper - INFO - Cookie consent accepted (selector match)
+2026-05-08 09:29:18 - scraper - INFO - Scrolling to download area...
+2026-05-08 09:29:20 - scraper - INFO - Scrolled to download area (9 links found)
+2026-05-08 09:29:20 - scraper - INFO - Looking for 3 target downloads
+2026-05-08 09:29:21 - scraper - INFO - Discovered 9 ZIP links with selector 'a[href$=".zip"][download]'
+2026-05-08 09:29:21 - scraper - INFO - Total unique ZIP links found: 9
+2026-05-08 09:29:21 - scraper - DEBUG -   -> https://epoch.ai/data/benchmark_data.zip (title: 'AI Capabilities')
+2026-05-08 09:29:21 - scraper - DEBUG -   -> https://epoch.ai/data/ai_chip_components.zip (title: 'AI Chip Components')
+2026-05-08 09:29:21 - scraper - DEBUG -   -> https://epoch.ai/data/ai_chip_owners.zip (title: 'AI Chip Owners')
+2026-05-08 09:29:21 - scraper - DEBUG -   -> https://epoch.ai/data/ai_chip_sales.zip (title: 'AI Chip Sales')
+2026-05-08 09:29:21 - scraper - DEBUG -   -> https://epoch.ai/data/ai_companies.zip (title: 'AI Companies')
+2026-05-08 09:29:21 - scraper - DEBUG -   -> https://epoch.ai/data/ai_models.zip (title: 'AI Models')
+2026-05-08 09:29:21 - scraper - DEBUG -   -> https://epoch.ai/data/data_centers/data_centers.zip (title: 'Frontier Data Centers')
+2026-05-08 09:29:21 - scraper - DEBUG -   -> https://epoch.ai/data/gpu_clusters.zip (title: 'GPU Clusters')
+2026-05-08 09:29:21 - scraper - DEBUG -   -> https://epoch.ai/data/ml_hardware.zip (title: 'Machine Learning Hardware')
+2026-05-08 09:29:21 - scraper - INFO - Matched: AI Benchmarking <- https://epoch.ai/data/benchmark_data.zip (page title: 'AI Capabilities')
+2026-05-08 09:29:21 - scraper - INFO - Matched: AI Models <- https://epoch.ai/data/ai_models.zip (page title: 'AI Models')
+2026-05-08 09:29:21 - scraper - INFO - Matched: Machine Learning Hardware <- https://epoch.ai/data/ml_hardware.zip (page title: 'Machine Learning Hardware')
+2026-05-08 09:29:21 - scraper - INFO - Matched 3/3 targets
+2026-05-08 09:29:21 - scraper - INFO - Clicking download for AI Benchmarking
+2026-05-08 09:29:21 - scraper - DEBUG - Clicked download for AI Benchmarking
+2026-05-08 09:29:23 - scraper - INFO - Downloaded: AI Benchmarking - 337418 bytes
+2026-05-08 09:29:24 - scraper - INFO - Clicking download for AI Models
+2026-05-08 09:29:24 - scraper - DEBUG - Clicked download for AI Models
+2026-05-08 09:29:26 - scraper - INFO - Downloaded: AI Models - 3232615 bytes
+2026-05-08 09:29:27 - scraper - INFO - Clicking download for Machine Learning Hardware
+2026-05-08 09:29:28 - scraper - DEBUG - Clicked download for Machine Learning Hardware
+2026-05-08 09:29:28 - scraper - INFO - Downloaded: Machine Learning Hardware - 28906 bytes
+2026-05-08 09:29:32 - scraper - INFO - Browser closed
+2026-05-08 09:29:32 - __main__ - INFO - Downloaded 3 files
+2026-05-08 09:29:32 - parser - INFO - 
+Processing 3 ZIP file(s)
+2026-05-08 09:29:32 - parser - INFO - Output directories created
+2026-05-08 09:29:32 - parser - INFO - Extracting benchmark_data.zip...
+2026-05-08 09:29:32 - parser - INFO -   Found 53 files in ZIP
+2026-05-08 09:29:32 - parser - DEBUG -   Extracted: README.md
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: gpqa_diamond.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: math_level_5.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: swe_bench_verified.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: otis_mock_aime_2024_2025.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: frontiermath.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: frontiermath_tier_4.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: simpleqa_verified.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: chess_puzzles.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: aider_polyglot_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: balrog_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: weirdml_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: vpct_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: fictionlivebench_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: geobench_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: simplebench_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: gdpval_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: metr_time_horizons_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: deepresearchbench_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: terminalbench_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: posttrainbench_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: gso_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: webdev_arena_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: video_mme_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: adversarial_nli_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: arc_agi_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: arc_ai2_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: bbh_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: bool_q_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: cad_eval_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: common_sense_qa_2_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: cybench_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: gsm8k_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: hella_swag_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: lambada_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: lech_mazur_writing_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: live_bench_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: mmlu_external.csv
+2026-05-08 09:29:33 - parser - DEBUG -   Extracted: open_book_qa_external.csv
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: os_world_external.csv
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: piqa_external.csv
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: science_qa_external.csv
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: superglue_external.csv
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: swe_bench_bash.csv
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: the_agent_company_external.csv
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: trivia_qa_external.csv
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: wino_grande_external.csv
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: apex_agents_external.csv
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: arc_agi_2_external.csv
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: hle_external.csv
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: additional_eci_data/eci_benchmark_difficulties_and_slopes.csv
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: additional_eci_data/eci_scaling.csv
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: epoch_capabilities_index.csv
+2026-05-08 09:29:34 - parser - INFO -   Extraction complete: 53 files
+2026-05-08 09:29:34 - parser - INFO - Extracting ai_models.zip...
+2026-05-08 09:29:34 - parser - INFO -   Found 5 files in ZIP
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: README.md
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: notable_ai_models.csv
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: frontier_ai_models.csv
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: large_scale_ai_models.csv
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: all_ai_models.csv
+2026-05-08 09:29:34 - parser - INFO -   Extraction complete: 5 files
+2026-05-08 09:29:34 - parser - INFO - Extracting ml_hardware.zip...
+2026-05-08 09:29:34 - parser - INFO -   Found 2 files in ZIP
+2026-05-08 09:29:34 - parser - INFO -   README conflict detected - renaming to README_ml_hardware.md
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: README_ml_hardware.md
+2026-05-08 09:29:34 - parser - DEBUG -   Extracted: ml_hardware.csv
+2026-05-08 09:29:34 - parser - INFO -   Extraction complete: 2 files
+2026-05-08 09:29:34 - parser - INFO - Checking for README conflicts...
+2026-05-08 09:29:34 - parser - INFO - All extractions complete
+2026-05-08 09:29:34 - __main__ - INFO - Successfully extracted files to output folders
+2026-05-08 09:29:34 - __main__ - INFO - Orchestrator completed successfully
